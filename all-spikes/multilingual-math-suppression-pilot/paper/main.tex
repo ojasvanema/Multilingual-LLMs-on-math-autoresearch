@@ -1,0 +1,296 @@
+\documentclass{article}
+
+\usepackage[preprint]{caisc_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{tabularx}
+
+\graphicspath{{../figures/}}
+
+\title{A Pilot Protocol for Testing Whether Multilingual Math Failures Are Internally Recoverable}
+
+\author{%
+  Anonymous Author(s) \\
+  Anonymous Institution \\
+  \texttt{anonymous@example.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Multilingual mathematical reasoning failures are often treated as language-understanding failures, but that behavioral label does not distinguish total absence of task-relevant information from a recoverable internal state. We present a scoped pilot for testing this distinction on parallel MGSM problems. The contribution is deliberately narrow: a reproducible dataset audit, a layerwise hidden-state and answer-prefix patching protocol, and first GPU runs with controls for tokenization, answer leakage, and generic middle-layer effects. Local CPU experiments confirm that the selected MGSM subset contains 250 matched problems in English, Swahili, Bengali, and German, with identical final-answer labels across languages. Kaggle T4 runs with Qwen2.5-1.5B-Instruct and Gemma-2-2B-IT on 40 problems did not find reliable same-problem patch specificity: same-problem English patches did not improve correct-answer probability more than wrong-problem English patches on average. This negative result narrows the suppression hypothesis and motivates behavioral filtering before SAE or geometry claims.
+\end{abstract}
+
+\section{Introduction}
+
+Large language models show strong but uneven multilingual reasoning behavior. MGSM introduced a compact benchmark of 250 grade-school math problems manually translated across ten languages, enabling matched comparisons across surface forms \citep{shi2022mgsm}. Recent work argues that multilingual reasoning gaps often arise from failures to map non-English inputs into the model's dominant reasoning language, motivating selective translation as a behavioral mitigation \citep{kang2025gaps}. That leaves a mechanistic question open: when a non-English math prompt fails, is the relevant mathematical state absent, or is it present but too weak or poorly routed to drive the answer?
+
+The research note that motivated this project proposed a strong answer: many failures may be signal-suppression artifacts in which target-language syntax dominates attenuated mathematical features at a bottleneck layer. That claim is interesting, but it is too strong for a first experiment. Sparse autoencoders can decompose model activations into sparse features \citep{lieberum2024gemmascope, rajamanoharan2024jumprelu}, and recent number-representation work suggests that arithmetic structure can sometimes be studied geometrically \citep{kantamneni2025trigonometry, levy2024digits}. Still, neither SAE visualizations nor PCA plots should be treated as primary evidence before a causal intervention works.
+
+This pilot therefore asks a smaller go/no-go question: in one open model, do target-language MGSM failures that are correct in English contain a localized internal state where English answer-prefix activation patching raises the correct numeric-answer probability more than matched controls? A positive result would justify SAE and geometry follow-ups. A negative result would narrow or falsify the current suppression story under this protocol.
+
+\section{Research question sharpening}
+
+The original one-sentence claim was that multilingual math failures often occur because correct mathematical concepts are suppressed by target-language syntax at a bottleneck layer. Under the research philosophy used for this project, that claim needs three constraints.
+
+\textbf{Surprise.} The surprising version is not that non-English prompts perform worse, which is already expected. The surprising version is that some failures remain internally recoverable before generation.
+
+\textbf{Fruitfulness.} If recoverability exists, follow-up work can ask whether recoverable failures share directions, sparse features, or geometric deformations, and whether interventions can repair failures without translation.
+
+\textbf{Rigor.} The pilot must rule out simpler explanations: token-length mismatch, translation inequivalence, answer leakage from the English donor, generic middle-layer importance, and output-formatting failures.
+
+The resulting pilot claim is:
+\begin{quote}
+In a small controlled sample of parallel MGSM prompts for one open model, some target-language failures that are correct in English show localized internal states where English activation patching increases correct-answer probability more than matched controls.
+\end{quote}
+This is a diagnostic claim, not yet a claim about syntax suppression or latent code-switching.
+
+\section{Dataset audit}
+
+MGSM does not include Hindi. The first pilot therefore uses English plus Swahili, Bengali, and German, which are all native MGSM languages. Hindi-specific claims require a separate benchmark or a translation protocol and are outside the current evidence.
+
+We downloaded the MGSM TSV files from the public Google Research URL-NLP repository and normalized them into a long CSV. Table~\ref{tab:dataset} summarizes the selected languages. All three target languages have zero final-answer mismatches against English, so answer-label mismatch is not a confound in this subset.
+
+\begin{table}[t]
+\caption{Local MGSM audit for the selected pilot languages.}
+\label{tab:dataset}
+\centering
+\begin{tabular}{lrrrr}
+\toprule
+Language & Rows & Mean chars & Median chars & Unique answers \\
+\midrule
+Bengali & 250 & 241.3 & 222.5 & 134 \\
+German & 250 & 270.9 & 246.0 & 134 \\
+English & 250 & 240.7 & 222.0 & 134 \\
+Swahili & 250 & 265.5 & 243.5 & 134 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\linewidth]{question_length_by_language.png}
+\caption{Question length by language in characters. German and Swahili are longer than English on average, so length and tokenization controls are mandatory for any activation-patching interpretation.}
+\label{fig:length}
+\end{figure}
+
+\section{Methods}
+
+\subsection{Prompting and scoring}
+
+The first pass uses answer-only prompts:
+\begin{quote}
+\small
+Solve the math problem. Return only the final numeric answer. Problem: \{question\} Answer:
+\end{quote}
+This avoids subjective alignment of chain-of-thought steps across languages. The primary metric is the log-probability of the first token of the correct numeric answer at the answer prefix. Generated exact match can be added later, but probability scoring separates model belief from formatting failure.
+
+\subsection{Layerwise divergence}
+
+For each matched English-target pair, the GPU script records hidden states at the final prompt token and computes layerwise cosine similarity. The analysis compares English-correct/target-correct examples with English-correct/target-failed examples. A useful signal would be a reproducible concentration of divergence in a layer band, not uniform separation across all layers.
+
+\subsection{Answer-prefix patching}
+
+For each problem and target language, the script patches the English hidden state at layer $\ell$ and the final prompt position into the target-language forward pass, then rescoring the correct answer token. The same operation is repeated for each layer.
+
+Three controls are required:
+\begin{itemize}
+\item \textbf{Wrong-problem donor:} patch from the next English problem.
+\item \textbf{Random same-norm donor:} patch a random vector scaled to the English donor norm.
+\item \textbf{Layer sweep:} report every layer rather than a selected bottleneck.
+\end{itemize}
+The success statistic is the difference between same-problem patch gain and the two control gains.
+
+\section{Preliminary results}
+
+The local portion of the pilot establishes that the selected MGSM languages are answer-aligned and that surface length differs enough to require explicit reporting. Figure~\ref{fig:length} shows the character-length distribution. A second local figure in the repository reports whitespace-delimited counts; this measure is only a rough proxy because true tokenization is model-specific.
+
+We then ran the GPU notebook on Kaggle using Qwen2.5-1.5B-Instruct and Gemma-2-2B-IT. Each completed run used 40 MGSM problems and Swahili/Bengali/German. Qwen patched all 28 transformer layers, producing 3,360 patch rows; Gemma patched all 26 transformer layers, producing 3,120 patch rows. Both runs completed without per-problem errors. Llama-3.1-8B was attempted in 4-bit mode but failed during model loading on a 16 GB T4 with CUDA out-of-memory, so it is not included as an experimental result.
+
+Table~\ref{tab:patch} reports the central control-adjusted result. Same-problem patching did not outperform wrong-problem patching on average in either completed model. The result is therefore negative for the simple answer-prefix patching protocol.
+
+\begin{table}[t]
+\caption{Kaggle T4 activation-patching results. Gains are changes in first-answer-token log probability relative to the unpatched target-language prompt.}
+\label{tab:patch}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Language & Same patch & Wrong patch & Same minus wrong \\
+\midrule
+Qwen & Bengali & -0.00656 & -0.00494 & -0.00162 \\
+Qwen & German & 0.01099 & 0.01104 & -0.00005 \\
+Qwen & Swahili & 0.00731 & 0.01123 & -0.00392 \\
+Gemma & Bengali & -0.01647 & -0.01434 & -0.00214 \\
+Gemma & German & -0.01783 & -0.01745 & -0.00038 \\
+Gemma & Swahili & -0.03428 & -0.03210 & -0.00219 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\linewidth]{model_comparison/qwen_gemma_language_comparison.png}
+\caption{Control-adjusted patch gain by model and language. Same-problem English patching does not outperform wrong-problem English patching on average for either completed model.}
+\label{fig:patch}
+\end{figure}
+
+\section{Reviewer-style risk assessment}
+
+\textbf{Tokenization and position mismatch.} The protocol patches only at the answer prefix in answer-only prompts. Bengali is heavily tokenization-confounded in both completed models, averaging 178 more Qwen tokens and 71 more Gemma tokens than English.
+
+\textbf{Patching answer leakage.} A same-problem English patch may inject answer information. The wrong-problem donor and same-norm random donor are mandatory; a same-answer different-problem donor should be added if enough examples exist.
+
+\textbf{Generic middle-layer importance.} A middle-layer peak alone is not multilingual-specific. Later runs should compare target-language patching with English-to-English paraphrase patching.
+
+\textbf{Geometry overclaiming.} PCA or UMAP plots can be dominated by language identity or length. Geometry should remain exploratory unless paired with quantitative metrics and causal tests.
+
+\textbf{SAE feature labeling.} Sparse features should be labeled operationally, for example as addition-associated across held-out languages, rather than as direct human concepts.
+
+\section{Next experiments}
+
+The next experiment should add behavioral filtering. The current runs patch all 40 examples, not only examples where English is correct and the target language fails. A stronger test should first generate answer-only outputs for all 250 MGSM examples, keep English-correct/target-failed pairs, and rerun patching on that subset. It should also add a same-answer different-problem donor. The Llama-3.1-8B run should move to a larger GPU before being used for architecture comparison. SAE and number-geometry analyses should remain deferred until same-problem patching beats these controls.
+
+\section{Conclusion}
+
+This spike converts an ambitious mechanistic hypothesis into a falsifiable pilot. The completed local work verifies dataset alignment for English, Swahili, Bengali, and German MGSM. The first two completed GPU runs are negative for the simple version of the hypothesis: answer-prefix English patching did not beat wrong-problem English patching on average in Qwen or Gemma. This does not rule out internal recoverability in filtered failure cases, but it does rule out treating unfiltered answer-prefix patch gains as evidence for syntax suppression.
+
+\begin{ack}
+This project was assisted by Claude and other AI coding and writing systems for experiment design, code generation, analysis scaffolding, and manuscript drafting. All claims in this draft are limited to the experiments that were actually run.
+\end{ack}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+
+\section{Reproducibility details}
+
+Local commands:
+\begin{verbatim}
+python src/download_mgsm.py --out data/mgsm --languages en sw bn de
+python src/inspect_mgsm.py --data-dir data/mgsm --out-dir results \
+  --fig-dir figures --languages en sw bn de
+\end{verbatim}
+
+GPU configurations used for the completed Kaggle runs:
+\begin{verbatim}
+MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct"
+N_PROBLEMS = 40
+PATCH_LAYERS = "all"
+DTYPE = "float16"
+
+MODEL_NAME = "google/gemma-2-2b-it"
+N_PROBLEMS = 40
+PATCH_LAYERS = "all"
+DTYPE = "float16"
+\end{verbatim}
+
+\section{Session flow and human input}
+
+The human provided \texttt{RQ.md}, which proposed the central hypothesis that multilingual math failures may reflect suppressed mathematical features rather than total concept absence. The human asked the agent to follow \texttt{voila.md}, design experiments, write code, run local tasks, specify GPU requirements, gather results, and draft a paper. The agent read the project instructions, used the default two-hour time budget because no explicit budget was supplied, inspected local resources, obtained skeptical sub-agent feedback, narrowed the claim, wrote the code and draft inside \texttt{all-spikes/multilingual-math-suppression-pilot/}, downloaded MGSM locally, and generated the dataset audit figures. The human ran the Qwen GPU notebook on Kaggle and returned \texttt{mgsm\_patch\_outputs.zip}. The human then ran the gated Gemma/Llama notebook and returned \texttt{mgsm\_patch\_outputs\_multi.zip}; Gemma completed and Llama failed during loading with T4 out-of-memory. The agent parsed the runs locally and updated the draft with the negative control-adjusted patching results.
+
+\section*{Conference For AI Scientists 2026 - AI Involvement Checklist}
+\label{checklist_ai_involvement}
+
+\subsection*{Research Stage Assessment}
+
+\begin{enumerate}
+\item \textbf{Hypothesis development}
+
+Answer: \involvementB{}
+
+Iteration Effort: \iterationLow{}
+
+Explanation: The initial hypothesis came from the human-written research note. AI assistance narrowed the claim into a falsifiable pilot and identified overclaiming risks.
+
+\item \textbf{Experimental design and implementation}
+
+Answer: \involvementC{}
+
+Iteration Effort: \iterationLow{}
+
+Explanation: AI systems designed the pilot protocol, controls, and scripts. The human supplied the topic and project constraints.
+
+\item \textbf{Analysis of data and interpretation of results}
+
+Answer: \involvementC{}
+
+Iteration Effort: \iterationLow{}
+
+Explanation: AI systems ran and summarized the local dataset audit and parsed the returned Kaggle activation-patching output.
+
+\item \textbf{Writing}
+
+Answer: \involvementC{}
+
+Iteration Effort: \iterationLow{}
+
+Explanation: AI systems drafted this manuscript and structured the limitations around the actual evidence.
+\end{enumerate}
+
+\subsection*{AI System Documentation}
+
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item \textbf{AI systems used}: A frontier coding-oriented large language model and an auxiliary large language model reviewer were used for experiment design, code generation, local execution, and manuscript drafting.
+
+\item \textbf{Observed AI Limitations}: The systems tended to propose ambitious mechanistic claims before enough causal evidence existed. The final scope was constrained by explicit reviewer-style checks and local compute limits.
+\end{enumerate}
+
+\section*{Conference For AI Scientists 2026 - Reproducibility and Responsibility Checklist}
+\label{checklist_reproducibility}
+
+\begin{enumerate}
+\item {\bf Claims}
+\item[] Answer: \answerYes{}
+\item[] Justification: The abstract and introduction state the completed dataset audit and the negative Qwen/Gemma GPU patching results without claiming syntax suppression.
+
+\item {\bf Limitations}
+\item[] Answer: \answerYes{}
+\item[] Justification: Limitations are discussed in the risk assessment and conclusion, including unfiltered examples, tokenization confounds, and no SAE evidence yet.
+
+\item {\bf Theory assumptions and proofs}
+\item[] Answer: \answerNA{}
+\item[] Justification: The paper contains no theoretical results.
+
+\item {\bf Experimental result reproducibility}
+\item[] Answer: \answerYes{}
+\item[] Justification: Local dataset commands and GPU commands are provided in the appendix and repository.
+
+\item {\bf Open access to data and code}
+\item[] Answer: \answerYes{}
+\item[] Justification: The code is included in the spike folder and the dataset is downloaded from the public MGSM repository.
+
+\item {\bf Experimental setting/details}
+\item[] Answer: \answerYes{}
+\item[] Justification: The local hardware, dataset languages, scripts, Kaggle models, and patching configurations are specified.
+
+\item {\bf Experiment statistical significance}
+\item[] Answer: \answerNo{}
+\item[] Justification: The paper reports aggregate patching results but does not yet include formal statistical tests in the main text.
+
+\item {\bf Experiments compute resources}
+\item[] Answer: \answerYes{}
+\item[] Justification: Local resources are reported. GPU requirements are specified qualitatively and should be updated with exact runtime after execution.
+
+\item {\bf Research Ethics}
+\item[] Answer: \answerYes{}
+\item[] Justification: The work uses public benchmark data and open-model analysis protocols. Broader safety implications are discussed cautiously.
+
+\item {\bf Broader impacts}
+\item[] Answer: \answerYes{}
+\item[] Justification: The work may help diagnose multilingual model failures, but internal interventions could also be adapted to bypass safeguards if misused.
+\end{enumerate}
+
+\end{document}

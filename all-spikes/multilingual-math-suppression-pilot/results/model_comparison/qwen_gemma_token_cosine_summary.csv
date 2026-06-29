@@ -1,0 +1,7 @@
+language,mean_target_tokens,mean_token_delta,mean_min_cosine,median_div_layer,model_label
+bn,251.7,178.175,0.7125838696956635,28.0,Qwen2.5-1.5B-Instruct
+de,92.35,18.825,0.8528467684984207,28.0,Qwen2.5-1.5B-Instruct
+sw,117.2,43.675,0.8599478706717492,28.0,Qwen2.5-1.5B-Instruct
+bn,146.55,71.275,0.8577918231487274,26.0,Gemma-2-2B-IT
+de,81.675,6.4,0.9260479301214218,26.0,Gemma-2-2B-IT
+sw,100.625,25.35,0.916276815533638,19.0,Gemma-2-2B-IT

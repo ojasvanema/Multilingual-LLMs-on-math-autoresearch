@@ -1,0 +1,51 @@
+\begin{thebibliography}{6}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Kang et~al.(2025)Kang, Hwang, Kim, Kim, and Lee]{kang2025gaps}
+Deokhyung Kang, Seonjeong Hwang, Daehui Kim, Hyounghun Kim, and Gary~Geunbae
+  Lee.
+\newblock Why do multilingual reasoning gaps emerge in reasoning language
+  models?
+\newblock \emph{arXiv preprint arXiv:2510.27269}, 2025.
+
+\bibitem[Kantamneni and Tegmark(2025)]{kantamneni2025trigonometry}
+Subhash Kantamneni and Max Tegmark.
+\newblock Language models use trigonometry to do addition.
+\newblock \emph{arXiv preprint arXiv:2502.00873}, 2025.
+
+\bibitem[Levy and Geva(2024)]{levy2024digits}
+Amit~Arnold Levy and Mor Geva.
+\newblock Language models encode numbers using digit representations in base
+  10.
+\newblock \emph{arXiv preprint arXiv:2410.11781}, 2024.
+
+\bibitem[Lieberum et~al.(2024)Lieberum, Rajamanoharan, Conmy, Smith, Sonnerat,
+  Varma, Kramar, Dragan, Shah, and Nanda]{lieberum2024gemmascope}
+Tom Lieberum, Senthooran Rajamanoharan, Arthur Conmy, Lewis Smith, Nicolas
+  Sonnerat, Vikrant Varma, Janos Kramar, Anca Dragan, Rohin Shah, and Neel
+  Nanda.
+\newblock Gemma scope: Open sparse autoencoders everywhere all at once on gemma
+  2.
+\newblock \emph{arXiv preprint arXiv:2408.05147}, 2024.
+
+\bibitem[Rajamanoharan et~al.(2024)Rajamanoharan, Lieberum, Sonnerat, Conmy,
+  Varma, Kramar, and Nanda]{rajamanoharan2024jumprelu}
+Senthooran Rajamanoharan, Tom Lieberum, Nicolas Sonnerat, Arthur Conmy, Vikrant
+  Varma, Janos Kramar, and Neel Nanda.
+\newblock Jumping ahead: Improving reconstruction fidelity with jumprelu sparse
+  autoencoders.
+\newblock \emph{arXiv preprint arXiv:2407.14435}, 2024.
+
+\bibitem[Shi et~al.(2022)Shi, Suzgun, Freitag, Wang, Srivats, Vosoughi, Chung,
+  Tay, Ruder, Zhou, Das, and Wei]{shi2022mgsm}
+Freda Shi, Mirac Suzgun, Markus Freitag, Xuezhi Wang, Suraj Srivats, Soroush
+  Vosoughi, Hyung~Won Chung, Yi~Tay, Sebastian Ruder, Denny Zhou, Dipanjan Das,
+  and Jason Wei.
+\newblock Language models are multilingual chain-of-thought reasoners.
+\newblock \emph{arXiv preprint arXiv:2210.03057}, 2022.
+
+\end{thebibliography}

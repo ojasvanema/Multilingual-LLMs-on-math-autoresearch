@@ -1,0 +1,5 @@
+language,rows,mean_chars,median_chars,mean_rough_words,median_rough_words,mean_digit_spans,unique_answers
+bn,250,241.284,222.5,41.36,38.0,3.532,134
+de,250,270.9,246.0,44.488,41.0,3.544,134
+en,250,240.712,222.0,46.264,43.0,3.532,134
+sw,250,265.484,243.5,44.732,42.5,3.532,134
