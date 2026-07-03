@@ -1,0 +1,5 @@
+language,rows,accuracy,empty_text_rate
+bn,250,0.012,0.924
+de,250,0.02,0.776
+en,250,0.048,0.752
+sw,250,0.02,0.64

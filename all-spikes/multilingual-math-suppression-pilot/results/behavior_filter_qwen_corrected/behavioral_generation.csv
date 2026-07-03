@@ -1,0 +1,3612 @@
+model,problem_id,language,gold_answer,prompt_tokens,generated_text,extracted_answer,is_correct
+Qwen/Qwen2.5-1.5B-Instruct,0,en,18,81,"30 To solve this, we first calculate how many eggs are left after eating some for breakfast and baking muffins for friends. Then, we find out",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,1,en,3,43,"6
+
+To solve this problem, we start by determining how much white fiber is needed for the robe. Since a robe requires 2 bolts of blue fiber",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,2,en,70000,74,"260000 To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of buying the house.
+2.",260000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,3,en,540,52,"540
+
+To solve this problem, we need to multiply the number of sprints by the distance of each sprint and then multiply that result by the",540.0,True
+Qwen/Qwen2.5-1.5B-Instruct,4,en,20,128,"10
+
+To solve this problem, we first calculate the total amount of feed given to all the chickens throughout the day:
+
+- In the morning, W",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,5,en,64,73,840,840.0,False
+Qwen/Qwen2.5-1.5B-Instruct,6,en,260,59,160,160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,7,en,160,86,160,160.0,True
+Qwen/Qwen2.5-1.5B-Instruct,8,en,45,121,150,150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,9,en,460,77,"630 To solve this problem, we need to calculate Eliza's total earnings based on her work hours and the given rates. Here's a step",630.0,False
+Qwen/Qwen2.5-1.5B-Instruct,10,en,366,77,"189 To solve this problem, we need to calculate the number of downloads for each month and then sum them up.
+
+First month's downloads =",189.0,False
+Qwen/Qwen2.5-1.5B-Instruct,11,en,694,81,"194 To solve this problem, we need to calculate the cost of each type of pastry Toula bought and then sum them up.
+
+First, let",194.0,False
+Qwen/Qwen2.5-1.5B-Instruct,12,en,13,84,"24
+
+To determine how many years it will take before Carlos starts earning money from his lemon tree, we need to calculate the net profit per year after",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,13,en,18,74,"18
+
+To solve this problem, we need to work backwards from the information given:
+
+1. After selling half of what was left at the orange house",18.0,True
+Qwen/Qwen2.5-1.5B-Instruct,14,en,60,69,35%,35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,15,en,125,111,"300 To solve this problem, we need to calculate the potential profits from each purchase plan based on their respective price increases and then compare them to determine",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,16,en,230,70,360,360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,17,en,57500,74,"46000 To solve this problem, we need to calculate Jill's earnings from both teaching and coaching separately, then sum them up to get her",46000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,18,en,7,45,"288
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many eggs Claire eats in one day.
+2. Determine",288.0,False
+Qwen/Qwen2.5-1.5B-Instruct,19,en,6,82,3,3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,20,en,15,80,13,13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,21,en,14,62,9,9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,22,en,7,72,"15
+Breaking down the solution:
+
+1. First, we calculate how many DVDs were sold to the first 3 customers:
+   - Each of these",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,23,en,8,57,"8 cm
+
+To solve this problem, we need to calculate how much the candle melts in one day and then subtract that amount from its original length.",8.0,True
+Qwen/Qwen2.5-1.5B-Instruct,24,en,26,56,34,34.0,False
+Qwen/Qwen2.5-1.5B-Instruct,25,en,2,84,"3
+To solve this problem, we need to calculate the total cost of the items Marie bought before adding the cost of the pizzas. 
+
+First, let",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,26,en,243,85,"279
+
+Final Answer:
+
+279",279.0,False
+Qwen/Qwen2.5-1.5B-Instruct,27,en,16,75,360,360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,28,en,25,67,35,35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,29,en,104,84,"74 To solve this problem, let's break it down step by step:
+
+1. We know that one pair of heels costs $33.
+2",74.0,False
+Qwen/Qwen2.5-1.5B-Instruct,30,en,109,56,43,43.0,False
+Qwen/Qwen2.5-1.5B-Instruct,31,en,80,80,"64
+
+To solve this problem, we need to calculate each friend's guess and then find the average of these guesses.
+
+1. The first friend guessed",64.0,False
+Qwen/Qwen2.5-1.5B-Instruct,32,en,35,58,70,70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,33,en,70,47,"75
+
+The number of gold coins is 75.",75.0,False
+Qwen/Qwen2.5-1.5B-Instruct,34,en,23,58,"18
+
+Final Answer:
+
+18",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,35,en,9,69,"68
+
+To solve this problem, we need to calculate the number of points Mike scored in each segment and then add them together.
+
+1. First",68.0,False
+Qwen/Qwen2.5-1.5B-Instruct,36,en,75,60,180,180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,37,en,2,80,"4
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money John made from selling his Lego sets.
+2",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,38,en,10,61,"5 mph To solve this, we need to calculate how many total hours John spends running in a week. We know that he runs for 3 hours on",5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,39,en,18,89,"12
+
+To solve this problem, we need to determine the speeds at which Dana runs, walks, and skips, then calculate the distance she travels based",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,40,en,8,61,8,8.0,True
+Qwen/Qwen2.5-1.5B-Instruct,41,en,200,145,600,600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,42,en,26,98,"26 To solve this problem, we need to determine how many pieces of pie were taken by the guests. We know that Grandma Jones baked 5 apple",26.0,True
+Qwen/Qwen2.5-1.5B-Instruct,43,en,48,78,400,400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,44,en,20,94,"40 To solve this problem, we need to calculate the total revenue from selling the candles, subtract the cost of supplies, and then find the net profit",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,45,en,104,109,"108
+To solve this problem, we need to calculate the total number of hours Meredith spent writing articles over the three days. Let's break it",108.0,False
+Qwen/Qwen2.5-1.5B-Instruct,46,en,163,110,"150
+
+Final Answer:
+150",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,47,en,800,67,"360 To solve this problem, we need to calculate the total amount John spent on both blue and red ties. 
+
+1. First, let's",360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,48,en,8,53,80,80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,49,en,30,60,"270
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of units in the building.
+2. Determine",270.0,False
+Qwen/Qwen2.5-1.5B-Instruct,50,en,294,53,1470,1470.0,False
+Qwen/Qwen2.5-1.5B-Instruct,51,en,5,66,"3 hours To solve this, we need to calculate the time taken for each leg of the journey and add them together.
+For the first part of the journey",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,52,en,15,79,"60 To solve this problem, we first calculate the total weight of the comic books that Uriah will remove:
+
+\[ \text{Weight of one comic",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,53,en,40,117,"800 To solve this problem, we need to calculate the total revenue earned by the mechanic on both days and then find the difference between them.
+
+First",800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,54,en,40,99,"35
+
+The Doubtfire family now has a total of 35 kittens.",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,55,en,14,67,"15
+
+To solve this problem, we start with the initial number of lollipops Jean has, which is 30. Jean then eats",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,56,en,3,62,"3
+You are an AI assistant that helps people find information. User will you give you a question. Your task is to provide the correct answer by adding",3.0,True
+Qwen/Qwen2.5-1.5B-Instruct,57,en,83,94,248,248.0,False
+Qwen/Qwen2.5-1.5B-Instruct,58,en,57,101,49.0,49.0,False
+Qwen/Qwen2.5-1.5B-Instruct,59,en,187,49,158,158.0,False
+Qwen/Qwen2.5-1.5B-Instruct,60,en,17,55,"18 To solve this problem, we need to determine how many of the 25 oranges in the basket are good. We know that there is",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,61,en,1430,78,$1380,1380.0,False
+Qwen/Qwen2.5-1.5B-Instruct,62,en,25000,85,"175000 To solve this problem, we need to calculate the total amount of money Marcy has earned over the course of her career and",175000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,63,en,1596,86,280,280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,64,en,300,109,360,360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,65,en,36,64,168,168.0,False
+Qwen/Qwen2.5-1.5B-Instruct,66,en,48,75,"100 To solve this problem, we need to calculate the number of players and coaches from each school and then sum them up.
+
+For one school:",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,67,en,595,71,"280
+
+To solve this problem, we need to find out how many of each type of gem are in the chest:
+
+1. The number of",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,68,en,36,54,15,15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,69,en,60,68,45,45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,70,en,7425,69,2430,2430.0,False
+Qwen/Qwen2.5-1.5B-Instruct,71,en,60,61,"60 Instructions
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of instructions in the second recipe.
+   - The",60.0,True
+Qwen/Qwen2.5-1.5B-Instruct,72,en,221,66,197,197.0,False
+Qwen/Qwen2.5-1.5B-Instruct,73,en,255,61,468.75,468.75,False
+Qwen/Qwen2.5-1.5B-Instruct,74,en,88,143,"65
+
+To solve this problem, we need to follow these steps:
+
+1. Round each price to the nearest dollar.
+   - Marigolds:",65.0,False
+Qwen/Qwen2.5-1.5B-Instruct,75,en,60,83,"32
+
+To solve this problem, we need to understand the pattern in which the square footage decreases with each level. Given that each level has half the",32.0,False
+Qwen/Qwen2.5-1.5B-Instruct,76,en,5,103,3,3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,77,en,100,62,120,120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,78,en,6,59,"4
+
+To solve this problem, we need to determine how many packages of each type Vincent would purchase and then calculate the total cost for each option. Finally",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,79,en,70,65,70,70.0,True
+Qwen/Qwen2.5-1.5B-Instruct,80,en,10,52,"18 liters
+
+The number of liters of water that was left is 18.",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,81,en,17,76,"45
+
+Final Answer:
+
+45",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,82,en,623,47,307,307.0,False
+Qwen/Qwen2.5-1.5B-Instruct,83,en,600,49,"400
+To solve this problem, we need to multiply the number of rose bushes by the number of roses per bush and then multiply that result by",400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,84,en,15,41,"15
+
+The football team won 15 games.",15.0,True
+Qwen/Qwen2.5-1.5B-Instruct,85,en,44,100,"108
+
+To solve this problem, we need to calculate the number of vacations Gene has taken and then multiply that by the number of blocks per vacation",108.0,False
+Qwen/Qwen2.5-1.5B-Instruct,86,en,22,105,"12
+
+The alarm rang 4 + (3 * 4) + (3/2 * 4) = 12 times in total",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,87,en,9360,96,"7200 To solve this problem, we need to calculate the increase in Sylvie's salary over the next three years based on the given policy and",7200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,88,en,8000,55,20000,20000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,89,en,24,66,30,30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,90,en,225,103,300,300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,91,en,28,53,"30
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many pets Marcia has.
+2. Use that information to",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,92,en,4,68,"7
+Breaking down the steps:
+- We know that James is 10 years old.
+- Since James is 1 year younger than Corey, we",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,93,en,36,101,52,52.0,False
+Qwen/Qwen2.5-1.5B-Instruct,94,en,348,68,"180
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of dogs.
+2. Use the given ratio (",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,95,en,40,59,"40
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of boys.
+2. Determine the number of girls.",40.0,True
+Qwen/Qwen2.5-1.5B-Instruct,96,en,3,49,5,5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,97,en,12,71,48,48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,98,en,5,113,"40
+
+To solve this problem, we start with the initial number of cars on the motorway, which is 30. Then, 5",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,99,en,58,99,"36
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of potted plants Mary currently has.
+   -",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,100,en,175,111,350,350.0,False
+Qwen/Qwen2.5-1.5B-Instruct,101,en,6,94,9,9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,102,en,26,82,"12
+
+To solve this problem, we need to calculate how many glasses of water John drinks during weekdays and then add the number of glasses of water he",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,103,en,140,81,140,140.0,True
+Qwen/Qwen2.5-1.5B-Instruct,104,en,500,65,400,400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,105,en,20,46,"30
+
+To solve this problem, we start by determining how many cookies Cody eats. Since Cody eats three times as many cookies as Amir, and Amir",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,106,en,72,61,"270 cubic inches
+To solve this problem, we need to calculate the inner dimensions of each box and then find their total volume. Here's how",270.0,False
+Qwen/Qwen2.5-1.5B-Instruct,107,en,3,131,2,2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,108,en,50,97,"40
+
+To solve this problem, let's break it down step by step:
+
+1. Let \( x \) be the number of cookies Henry intended",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,109,en,28,78,"34
+
+To solve this problem, we need to calculate the total cost of buying 10 gallons of gas and then subtract the cashback rewards from",34.0,False
+Qwen/Qwen2.5-1.5B-Instruct,110,en,45,104,50,50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,111,en,16,86,1280,1280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,112,en,24,79,"12
+
+To determine how many times the whiteboard is cleaned in a day, we need to consider both the number of teachers and their usage patterns:",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,113,en,25,47,"30
+
+Ryan has planted a total of 2 * 15 = 30 flowers over 15 days.
+Out of these,",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,114,en,6,97,"300
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the capacity of Brittany's phone.
+2. Use the information",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,115,en,90,109,30,30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,116,en,42,68,"60
+
+To solve this problem, we need to understand that the ratio of teaspoons of sugar to cups of water is given as 7:13",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,117,en,360,47,360,360.0,True
+Qwen/Qwen2.5-1.5B-Instruct,118,en,4,90,"6 To solve this problem, we start by calculating the initial number of vehicles:
+
+1. There are 2 containers with 5 vehicles each.
+   \",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,119,en,95200,100,"128000
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate Adrien's salary four years ago.
+2",128000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,120,en,240,56,180,180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,121,en,27,70,"42
+
+To solve this problem, we need to calculate the total number of fruits that Morisette and Kael brought together. 
+
+First, let",42.0,False
+Qwen/Qwen2.5-1.5B-Instruct,122,en,48,78,30,30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,123,en,50,53,"65
+
+To solve this problem, we need to break it down into two parts:
+
+1. Calculate how far Rosie can run at her initial speed of",65.0,False
+Qwen/Qwen2.5-1.5B-Instruct,124,en,10,87,"45
+
+The number of letters in the pile of already-stamped letters when Jennie began was 45.",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,125,en,10,133,"13
+
+This is a simple arithmetic problem involving addition and subtraction. The key steps are:
+
+1. Let's denote the number of spoons Julia originally",13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,126,en,82,71,52,52.0,False
+Qwen/Qwen2.5-1.5B-Instruct,127,en,120,52,"150
+
+To solve this problem, we start by identifying the number of friends each person has based on the given information:
+
+- Lily made 5",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,128,en,880,102,"375 $ To solve this problem, we need to determine the cost of each item based on the given information:
+
+1. Each pepper costs $1",375.0,False
+Qwen/Qwen2.5-1.5B-Instruct,129,en,10000,80,"36,000 To solve this problem, we need to calculate the total revenue generated by the hospital from its daily visits and then subtract the cost",36000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,130,en,30,71,"35
+
+Final Answer:
+35",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,131,en,940,51,"1200 To solve this problem, we need to calculate the expenditure for each month and then add them together.
+
+In May, Joseph's expenditure was",1200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,132,en,60,74,"78 To solve this problem, we need to calculate the total number of rides taken by both Pam and Fred and then multiply it by the cost per ride",78.0,False
+Qwen/Qwen2.5-1.5B-Instruct,133,en,13,63,20,20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,134,en,720,45,240,240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,135,en,40,63,"47
+
+Final Answer:
+47",47.0,False
+Qwen/Qwen2.5-1.5B-Instruct,136,en,6,61,"9 To solve this problem, we first need to determine how many unicorns are in the Scottish Highlands. Since one third of all the unicorns are in",9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,137,en,29,91,34.8,34.8,False
+Qwen/Qwen2.5-1.5B-Instruct,138,en,105,90,"25
+
+To solve this problem, we need to calculate the number of questions Mark could have answered in each test based on his given rates and time constraints",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,139,en,70,63,"58
+
+Final Answer:
+58",58.0,False
+Qwen/Qwen2.5-1.5B-Instruct,140,en,20,56,"25% To solve this problem, we first need to determine how many semi-automatic cars there are. We know that out of the total number of cars",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,141,en,400,57,"2800
+To solve this problem, we need to set up equations based on the given information:
+
+1) Let \( B \) represent the",2800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,142,en,140,63,560,560.0,False
+Qwen/Qwen2.5-1.5B-Instruct,143,en,16,74,25,25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,144,en,20,150,"104 To solve this problem, we first calculate the total number of clients Kim plans to serve:
+
+- Current clients: 3
+- Potential clients",104.0,False
+Qwen/Qwen2.5-1.5B-Instruct,145,en,4000,65,"40000
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of pineapples in one hect",40000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,146,en,"2,125",99,"2750 To solve this problem, we need to calculate the total number of Lego pieces Johnny picked up by adding the pieces from each box:
+
+-",2750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,147,en,75,142,"45
+
+To solve this problem, we need to break it down step by step:
+
+1. In the first 6 hours, 30 bees",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,148,en,30,82,"34
+
+To solve this problem, we need to calculate the total cost of the tickets and then subtract the amount of change given back to find out how",34.0,False
+Qwen/Qwen2.5-1.5B-Instruct,149,en,16,58,"36
+
+Final Answer:
+
+36",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,150,en,4,110,"15 minutes To solve this problem, we need to calculate the time it takes for each person to reach their destination and then determine who arrives first and by",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,151,en,5,107,"10.75 To solve this problem, we need to calculate the total cost of inflating the tires for each group and then sum them up.",10.75,False
+Qwen/Qwen2.5-1.5B-Instruct,152,en,4,58,84,84.0,False
+Qwen/Qwen2.5-1.5B-Instruct,153,en,48,120,"60
+
+To solve this problem, we need to work backwards from the information given:
+
+1. After the seagull stole the pack, there were",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,154,en,272,88,"304
+To solve this problem, we need to calculate the total number of hours Kimo spends attending classes in a week first. 
+
+On Mondays",304.0,False
+Qwen/Qwen2.5-1.5B-Instruct,155,en,280,91,"588
+
+To solve this problem, we need to calculate the total length of all the baked goods that Bill bakes every day. 
+
+First,",588.0,False
+Qwen/Qwen2.5-1.5B-Instruct,156,en,1400,91,600,600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,157,en,80,120,280,280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,158,en,34,67,36,36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,159,en,15,75,"7
+
+Final Answer:
+7",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,160,en,16,72,26,26.0,False
+Qwen/Qwen2.5-1.5B-Instruct,161,en,32,89,"47
+
+To solve this problem, we need to calculate the total number of each type of fish caught by both Anakin and Locsin, then sum",47.0,False
+Qwen/Qwen2.5-1.5B-Instruct,162,en,92,59,144,144.0,False
+Qwen/Qwen2.5-1.5B-Instruct,163,en,50,73,"28
+
+To solve this problem, we need to determine the value of each toy based on the given information:
+
+1. A doll costs as much as",28.0,False
+Qwen/Qwen2.5-1.5B-Instruct,164,en,15,84,125,125.0,False
+Qwen/Qwen2.5-1.5B-Instruct,165,en,77,134,689,689.0,False
+Qwen/Qwen2.5-1.5B-Instruct,166,en,5,77,45,45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,167,en,16,46,"14
+
+To solve this problem, we can set up an equation based on the information given:
+
+Let \( S \) represent Seth's current age and",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,168,en,18,44,"30 To solve this problem, we start by identifying the amount of money Ethel has, which is given as $8. According to the information provided",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,169,en,120,48,"300
+
+To solve this, we need to calculate the total distance Pancho walks in a week. 
+
+- On weekdays (Monday to Friday),",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,170,en,150,72,"140 To solve this problem, we need to calculate the cost of each component of the uniform and then sum them up.
+
+First, let's find",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,171,en,1210,73,420,420.0,False
+Qwen/Qwen2.5-1.5B-Instruct,172,en,51,79,"40
+
+To solve this problem, we need to determine the ages of each bird step by step:
+
+1. We know that Sally Forty-two (S",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,173,en,18000,95,"46000 To solve this problem, we first need to calculate the total monthly payments for each debt:
+
+1. Student loans: $30",46000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,174,en,95,116,"120 minutes To solve this problem, we need to calculate the total time required to peel and cut all 60 potatoes. 
+
+First, let",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,175,en,15,82,18,18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,176,en,100,62,"180
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the total number of non-Japanese Asian participants.
+2.",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,177,en,350,110,1500,1500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,178,en,122,59,"126 To solve this problem, we need to determine how many crabs each person has and then sum them up.
+
+First, let's find out",126.0,False
+Qwen/Qwen2.5-1.5B-Instruct,179,en,130,59,270,270.0,False
+Qwen/Qwen2.5-1.5B-Instruct,180,en,20,66,15,15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,181,en,160,111,"400
+
+To solve this problem, we need to determine the total number of flowers Sandra needs and then find out how many red roses she requires.",400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,182,en,23,53,"41
+
+The solution to this problem involves understanding that Jean is two years older than Mark, and then using the information about Mark being five years older than",41.0,False
+Qwen/Qwen2.5-1.5B-Instruct,183,en,2,151,"120
+
+To determine how many seconds the faster team wins by, we need to calculate the total time for both teams to complete the race.
+
+For",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,184,en,25,58,"10% To solve this problem, we need to calculate the probabilities of two different events and then find the difference between them expressed as a percentage.
+
+First",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,185,en,30,56,"30
+
+To solve this problem, we need to find out how many apples Jenna picked first. Since she picked half as many apples as her mom,",30.0,True
+Qwen/Qwen2.5-1.5B-Instruct,186,en,5,132,4,4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,187,en,106,57,96,96.0,False
+Qwen/Qwen2.5-1.5B-Instruct,188,en,50,86,"160
+
+To solve this problem, we need to calculate the cost of buying the bags of wheat, the transportation cost for each bag, and then",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,189,en,34,85,"16.75 To solve this problem, we first need to calculate the total cost of the fair tickets and food. The cost of the tickets is",16.75,False
+Qwen/Qwen2.5-1.5B-Instruct,190,en,360,46,"108
+
+The solution is as follows:
+
+To find out how many peaches John collects, we need to multiply the number of minutes he spends collecting",108.0,False
+Qwen/Qwen2.5-1.5B-Instruct,191,en,5,53,105,105.0,False
+Qwen/Qwen2.5-1.5B-Instruct,192,en,91,72,"48 To solve this problem, we need to calculate how many trees Tom has after each year for 10 years and then account for the trees that",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,193,en,24,137,"24 To solve this problem, we need to follow the steps given:
+
+1. **Friday**: The neighbors place 18 pink plastic flamingos on",24.0,True
+Qwen/Qwen2.5-1.5B-Instruct,194,en,10,57,"6
+
+To solve this problem, we first need to determine how many crayons Violetta can buy with her $20. Since each crayon costs",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,195,en,12,57,4.80,4.8,False
+Qwen/Qwen2.5-1.5B-Instruct,196,en,120,59,"0
+To solve this problem, we need to divide the total amount of carrots by the number of restaurants:
+
+200 pounds / 40 restaurants",0.0,False
+Qwen/Qwen2.5-1.5B-Instruct,197,en,6277,69,"6307
+
+To solve this problem, we need to subtract the number of men and women from the total population:
+
+Total Population = 23",6307.0,False
+Qwen/Qwen2.5-1.5B-Instruct,198,en,320,92,"160
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many cards Elaine collected in the first month.
+   -",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,199,en,7500,95,2500,2500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,200,en,55,67,"105
+
+To solve this problem, we need to calculate the total amount of water Baldur gets in both the morning and the afternoon, then multiply",105.0,False
+Qwen/Qwen2.5-1.5B-Instruct,201,en,"114,200",87,"438000 To solve this problem, we need to calculate the total amount of money John made during the year after winning the award.",438000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,202,en,100,66,"100
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of grapes produced by Josie's farm in",100.0,True
+Qwen/Qwen2.5-1.5B-Instruct,203,en,31,113,"40
+
+To solve this problem, we need to calculate the total number of slices of cheese Carl used throughout the week. 
+
+1. For sandwiches:",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,204,en,98,76,85,85.0,False
+Qwen/Qwen2.5-1.5B-Instruct,205,en,98,104,95,95.0,False
+Qwen/Qwen2.5-1.5B-Instruct,206,en,860,94,190 kilometers.,190.0,False
+Qwen/Qwen2.5-1.5B-Instruct,207,en,2600,73,"1600
+To solve this problem, we need to calculate the total weight of the chocolate bars and the candied apples separately, then add them",1600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,208,en,76,78,"120
+
+To solve this problem, we need to calculate the total number of cakes Rose bought over the three days:
+
+1. **Monday**: She",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,209,en,145,54,"4500 To solve this problem, we need to set up an equation based on the given information:
+
+Let \( C \) be the cost of",4500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,210,en,10,117,6,6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,211,en,4,73,"7
+
+To solve this problem, we need to set up an equation based on the information given:
+
+1) Let's denote the number of red chickens as",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,212,en,5,63,0.5,0.5,False
+Qwen/Qwen2.5-1.5B-Instruct,213,en,250,78,350,350.0,False
+Qwen/Qwen2.5-1.5B-Instruct,214,en,8,79,160,160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,215,en,44,76,40,40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,216,en,220,71,"3480
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount Janeth needs to repay.
+2.",3480.0,False
+Qwen/Qwen2.5-1.5B-Instruct,217,en,15,50,"21
+
+The number of daisies is 4 + 7 = 11. The total number of flowers is 4 + 1",21.0,False
+Qwen/Qwen2.5-1.5B-Instruct,218,en,45,60,"35
+
+To solve this problem, we need to follow these steps:
+
+1. Determine Harriet's current age.
+   - Harriet is currently",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,219,en,54,75,"94 To solve this, we first calculate how many points Yuri scored by adding 10 to half of Naomi's score:
+
+Yuri = (Na",94.0,False
+Qwen/Qwen2.5-1.5B-Instruct,220,en,70,66,95,95.0,False
+Qwen/Qwen2.5-1.5B-Instruct,221,en,90,78,30,30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,222,en,140,46,"130
+
+The solution involves adding the number of geraniums (90) to the number of petunias, which is 40",130.0,False
+Qwen/Qwen2.5-1.5B-Instruct,223,en,20000,62,24000,24000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,224,en,180,82,"246 To solve this problem, we need to calculate the cost of each rental separately and then add them together.
+
+For Carlos:
+- The cost per",246.0,False
+Qwen/Qwen2.5-1.5B-Instruct,225,en,9,74,"14
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. First, let's determine how long it takes Andrew to",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,226,en,33,85,"25% To solve this problem, we first need to determine the total number of cards James has after losing some water type cards and buying new grass type",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,227,en,9,131,"14.75 To solve this problem, we need to calculate the total cost of Chad's burrito by adding up all the individual costs and then",14.75,False
+Qwen/Qwen2.5-1.5B-Instruct,228,en,1,72,12,12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,229,en,21,104,"60
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many watermelons were ready for harvest initially.
+2.",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,230,en,"276,000",78,"348000 To solve this problem, we need to calculate the total cost of buying the cars, including taxes and registration fees. 
+
+First",348000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,231,en,50,73,"130
+
+Final Answer:
+
+130",130.0,False
+Qwen/Qwen2.5-1.5B-Instruct,232,en,75,57,"125
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of ants on the farm.
+2. Calculate the",125.0,False
+Qwen/Qwen2.5-1.5B-Instruct,233,en,12,69,12,12.0,True
+Qwen/Qwen2.5-1.5B-Instruct,234,en,21,69,"48
+
+To solve this problem, we first determine how many tomatoes Steve's girlfriend eats in a week. Since Steve eats twice as much as his girlfriend",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,235,en,10,73,5,5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,236,en,31,76,13,13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,237,en,90,62,70,70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,238,en,68,56,"55
+
+To solve this problem, we need to determine the age of each girl and then find their total sum.
+
+1. **Jessa's Age",55.0,False
+Qwen/Qwen2.5-1.5B-Instruct,239,en,280,105,"240 To solve this problem, we need to follow these steps:
+
+1. Calculate the number of students who left through exit A.
+2. Determine",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,240,en,21,53,"27
+
+The number of candies that James has is half the number of candies that John has (since John has twice as many). So, if John",27.0,False
+Qwen/Qwen2.5-1.5B-Instruct,241,en,6,55,"6 To solve this problem, we need to consider that Dolly has two books and Pandora has one book. When Dolly reads her own book, she",6.0,True
+Qwen/Qwen2.5-1.5B-Instruct,242,en,3,84,1080,1080.0,False
+Qwen/Qwen2.5-1.5B-Instruct,243,en,250,80,425,425.0,False
+Qwen/Qwen2.5-1.5B-Instruct,244,en,20,92,"18
+
+---
+
+Problem: A car travels at an average speed of 60 miles per hour for 3 hours. How far does it travel?",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,245,en,7,82,"16
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of snails in both aquariums.
+2.",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,246,en,27000,104,"38750 To solve this problem, we need to calculate the total cost before the discount and then apply the discount. 
+
+First, let's",38750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,247,en,32,92,37,37.0,False
+Qwen/Qwen2.5-1.5B-Instruct,248,en,300,52,300,300.0,True
+Qwen/Qwen2.5-1.5B-Instruct,249,en,"5,600",83,"6800 To solve this problem, we need to calculate the number of cookies each person ate over the two days and then find the difference in calories",6800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,0,sw,18,141,"32
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Determine how many times Janet can ride the bus in a day",32.0,False
+Qwen/Qwen2.5-1.5B-Instruct,1,sw,3,67,"10
+
+Joho hutumia komeo 2 za ufumwele wa buluu na nusu ya kiasi hicho cha uf",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,2,sw,70000,104,"260000
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of the house after adding the",260000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,3,sw,540,75,"180
+
+Explanation:
+To solve this, we need to understand that ""kukimbia"" means ""to multiply,"" and ""mbio f",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,4,sw,20,212,"35
+
+Explanation:
+To solve this problem, we need to calculate the total number of chickens that Wendi has based on the information provided about her chicken",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,5,sw,64,111,"240
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how much money Kylar spent on groceries.
+2.",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,6,sw,260,93,"16
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the number of days in each city's week based on",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,7,sw,160,131,"160
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total time spent on tasks other than writing.",160.0,True
+Qwen/Qwen2.5-1.5B-Instruct,8,sw,45,204,"100
+
+The correct answer to the given math problem is 100. 
+
+To arrive at this solution:
+
+1. John had initially",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,9,sw,460,119,"30
+
+The amount of money Eliza has after spending on a souvenir is calculated by adding the cost of the souvenir to her initial amount of money.",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,10,sw,366,126,"180
+
+The program purchased a house for 60 million shillings. The cost of the first property was 2 times that of the",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,11,sw,694,141,"147
+
+The total cost of goods sold is calculated by adding up the costs for each type of good:
+
+- For the first type of good (",147.0,False
+Qwen/Qwen2.5-1.5B-Instruct,12,sw,13,125,"240
+
+To solve this problem, we need to break it down into steps:
+
+1. First, let's find out how many times Carlos can",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,13,sw,18,132,"10
+
+Melanie has a total of 10 fish in her aquariums (nyumbas). She has 2 tanks with 5 gold",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,14,sw,60,130,"16
+
+Explanation:
+
+To solve this problem, we need to calculate the total percentage of students who passed in all subjects (muziki, kis",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,15,sw,125,214,"3600
+
+Explanation:
+To solve this problem, we need to calculate the total amount of money that Mfanyabiashara will have after",3600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,16,sw,230,123,"230
+
+The number of passengers on the train that left for San Rafael was 80. The number of passengers who boarded the train at Mag",230.0,True
+Qwen/Qwen2.5-1.5B-Instruct,17,sw,57500,102,"40
+
+The total amount of money that Jill has is 40 kuna. The reasoning behind this solution involves understanding the given information about Jill's",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,18,sw,7,63,"12
+
+Explanation:
+To solve this problem, we need to understand that it's asking for a number that is obtained by adding 3 (the amount",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,19,sw,6,134,"8
+
+The question asks for the number of items that can be bought with $4 after spending $1 on a snack, given that you have $1",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,20,sw,15,131,"3
+
+The number of liters of water that Nina will have left after drinking from both her own and her neighbor's wells is 3 liters.",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,21,sw,14,90,"9
+
+The sum of their ages is 44 (23 + 31). Since Samantha's age increases by 6 each year and she",9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,22,sw,7,114,"14
+
+Billy aliuza DVD na 14 Jumanne. Ana watafuta 8 DVD, 3 DVD na mmo",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,23,sw,8,88,"3 hours
+
+The duration of time between 2 o'clock and 7:00 PM is 5 hours, not 3 hours as initially stated",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,24,sw,26,87,"13.875
+
+To solve this problem, we need to find out what the original price of the book was before a 25%",13.875,False
+Qwen/Qwen2.5-1.5B-Instruct,25,sw,2,133,"6
+
+Marie aliagiza maboksi mangapi ya pizza ikiwa kila boksi linagharimu $8.5",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,26,sw,243,118,"98.00
+
+Mishka alitumia dola ngapi kununua bidhaa zote za mavazi alizonun",98.0,False
+Qwen/Qwen2.5-1.5B-Instruct,27,sw,16,113,"240
+
+Explanation:
+To solve this problem, we need to calculate how much money Cynthia had before buying the ice cream cones and then determine how much",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,28,sw,25,119,"35
+
+The total number of days in the safari is 60, and the safari started on day 20. Therefore, the safari ended",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,29,sw,104,176,"106
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's find out how much Jozi (",106.0,False
+Qwen/Qwen2.5-1.5B-Instruct,30,sw,109,82,"82
+
+The sum of their ages is 162 years and the difference between their ages is 10 years. Therefore, to find the",82.0,False
+Qwen/Qwen2.5-1.5B-Instruct,31,sw,80,141,"140
+
+The total number of people in the group is 140.",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,32,sw,35,76,"7.5
+
+The question is asking how much money John had left after spending a quarter of his initial amount, which was $10. To find",7.5,False
+Qwen/Qwen2.5-1.5B-Instruct,33,sw,70,66,"80 kuna
+
+To solve this problem, we need to subtract the amount of money Gretchen spent on food from her total earnings:
+
+Total earnings =",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,34,sw,23,75,"36
+
+The number of zaiyes that Siobhan has is 36. (3 x 12 = 36)",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,35,sw,9,87,"36
+
+Explanation:
+To solve this problem, we need to calculate the total number of points Mike scored in a match based on the given information.
+
+1",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,36,sw,75,87,"10.00
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how much each piece of fruit costs.
+2.",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,37,sw,2,115,"47
+
+Explanation:
+To solve this problem, we need to break it down into steps:
+
+1. First, let's calculate how much money John spent",47.0,False
+Qwen/Qwen2.5-1.5B-Instruct,38,sw,10,94,"180
+
+Explanation:
+To solve this, we need to break down the information given and calculate step by step:
+
+1. John has 60",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,39,sw,18,149,"12
+
+Explanation:
+To solve this problem, we need to understand that Dana is choosing between two options based on whether she wants a large or small pizza",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,40,sw,8,84,"2
+Explanation:
+To solve this problem, we need to understand that the question is comparing the number of iPhones each person has based on their names and ages",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,41,sw,200,253,"600
+
+The question is asking for the difference between the total amount of money spent on buying the shoes (which was $1000)",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,42,sw,26,160,"6
+
+The number of days that the woman had to wait for her second child to be born is 6 days. This can be calculated by subtracting",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,43,sw,48,125,"400
+
+Explanation:
+To solve this problem, we need to calculate how many grams of chipsi are needed for a kilogram (kg) and",400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,44,sw,20,140,"30
+
+Explanation:
+To solve this problem, we need to understand that Charlie is buying 10 items at $1 each and then buys another item",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,45,sw,104,189,"10
+
+Piga hesabu ya jumla ya saa alitumia kuandika makala katika siku hizo tatu",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,46,sw,163,184,158,158.0,False
+Qwen/Qwen2.5-1.5B-Instruct,47,sw,800,105,"160
+
+The question asks how much money John had before buying the second item, given that he spent $40 on the first item and had",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,48,sw,8,84,"2
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for the difference between two numbers. The first number given is",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,49,sw,30,91,"20
+
+Explanation:
+To solve this problem, we need to calculate how many more houses Richard needs to build in order to reach his goal of building",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,50,sw,294,78,1048,1048.0,False
+Qwen/Qwen2.5-1.5B-Instruct,51,sw,5,102,"3
+
+The number of items that were not sold is 3. 
+
+To arrive at this solution, we first determine how many items were sold and then",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,52,sw,15,133,"60
+
+Mkoba wa kitabu wa Uriah unakuwa mzito sana kwake. Anahitaji kuondoa pa",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,53,sw,40,207,"80
+
+Explanation:
+To solve this problem, we need to determine how many more items (siku) Makanika had compared to his initial amount",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,54,sw,40,171,"30
+
+The family of Doubtful had three children: Patchy (age 18), Trixie (age 6) and a",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,55,sw,14,80,"46
+Jean has eaten 30 times, and he ate 2 more times than usual when eating with others. So far, he has eaten",46.0,False
+Qwen/Qwen2.5-1.5B-Instruct,56,sw,3,85,"10
+
+Explanation:
+To solve this problem, we need to determine how many times Pete can use his $7 bills and $7 coins to make a",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,57,sw,83,160,"2495
+
+The question is asking for the difference between the total amount of money Daraja had initially and the amount he spent on buying the items",2495.0,False
+Qwen/Qwen2.5-1.5B-Instruct,58,sw,57,151,"68.00
+
+The final answer is 68.00.",68.0,False
+Qwen/Qwen2.5-1.5B-Instruct,59,sw,187,81,"135
+
+Explanation:
+To solve this problem, we need to understand that Kichaka cha rasiberi means ""total"" in Swahili",135.0,False
+Qwen/Qwen2.5-1.5B-Instruct,60,sw,17,74,"36
+
+Machungwa mangapi ni 36. 
+
+Explanation:
+To solve this problem, we need to calculate the total number of items",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,61,sw,1430,106,"960
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money spent by Janet.
+2. Determine",960.0,False
+Qwen/Qwen2.5-1.5B-Instruct,62,sw,25000,139,"160000
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the amount of money Mercy had before buying the",160000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,63,sw,1596,156,"280
+
+Piga hesabu ya jumla ya kiwango ambacho alikuwa amelipia huduma ya utir",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,64,sw,300,187,"80
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Determine how many tangi moja ya mafuta ya",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,65,sw,36,104,"10
+
+Explanation:
+To solve this problem, we need to understand that Jim has a total of 7 hours available for activities (television watching and",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,66,sw,48,133,"10
+
+Explanation:
+To solve this problem, we need to understand that the total number of students is equal to the sum of two groups: those who",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,67,sw,595,116,"200
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of students in the class.
+2",200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,68,sw,36,87,"120
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for the total number of students in a school based on",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,69,sw,60,87,"200
+
+Bailey huanza kwa kiasi fulani cha pesa. Kisha hupokea marupurupu ya",200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,70,sw,7425,104,"240
+
+To solve this problem, we need to determine how much money Judy spent on buying books for her students and then calculate how many books she",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,71,sw,60,97,"40
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for the total number of days it takes for a person to",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,72,sw,221,110,"106
+
+The total amount of money Tommy spent on snacks is calculated by adding the cost of the candy to the cost of the juice boxes. So",106.0,False
+Qwen/Qwen2.5-1.5B-Instruct,73,sw,255,93,"45.75
+Riba ya 2% itatozwa kwa kila simu = 150 x 2/",45.75,False
+Qwen/Qwen2.5-1.5B-Instruct,74,sw,88,209,"63.05
+
+Explanation:
+To solve this problem, we need to calculate the total cost of the flowers that Artie bought and then subtract it",63.05,False
+Qwen/Qwen2.5-1.5B-Instruct,75,sw,60,131,"8
+
+Explanation:
+To solve this problem, we need to understand that the total amount of money in the piggy bank is divided into two parts - one",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,76,sw,5,182,"70
+
+The total number of meals Cecilia prepared for her son is 180. She served him 1 meal on his first day and",70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,77,sw,100,96,"1600
+
+Pigirafunza:
+
+Sarah hufua nguo mara 4 zaidi ya David, kama",1600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,78,sw,6,82,"45
+
+Explanation:
+To solve this problem, we need to break it down into smaller steps:
+
+1) First, let's calculate how much Vincent spent",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,79,sw,70,100,"70
+
+The question asks how much money John had after spending 30% of his initial amount on a purchase that cost him $100",70.0,True
+Qwen/Qwen2.5-1.5B-Instruct,80,sw,10,73,"80
+
+The number of liters of water in a container is calculated by dividing the total amount of water (24 liters) by the fraction that was",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,81,sw,17,112,"45
+Explanation:
+
+To solve this problem, we need to follow these steps:
+
+1. First, let's find out how many vibandikos",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,82,sw,623,69,"300
+
+The sum of the ages of Grace and Alex is 300 years. To find out how old Alex is, we need to",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,83,sw,600,69,"14
+
+Dan anapanda vichaka 3 vya waridi.
+Kila kichaka cha waridi kina waridi 2",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,84,sw,15,60,"14
+
+The question asks for the number of items that were not purchased, which is given as 8. To find out how many items were purchased",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,85,sw,44,170,"11
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of years Gene lived.
+   - The",11.0,False
+Qwen/Qwen2.5-1.5B-Instruct,86,sw,22,156,"12
+
+Explanation:
+To solve this problem, we need to understand that each type of animal has a specific number of legs. We are given information about",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,87,sw,9360,169,"720
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of the items before any discounts.
+2.",720.0,False
+Qwen/Qwen2.5-1.5B-Instruct,88,sw,8000,78,"29,000
+
+Rekodi ya kwanza ya Marilyn iliuza nakala mara 10 zaidi ya rek",29000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,89,sw,24,112,"32
+
+To solve this problem, we need to follow these steps:
+
+1. **Identify the total amount of money Christina has:** We know that",32.0,False
+Qwen/Qwen2.5-1.5B-Instruct,90,sw,225,166,"30
+
+Ted the T-Rex had a total of 20 dinosaurs in his family and he has 5 children. If each child has",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,91,sw,28,101,"24
+
+The number of women who are taller than their mothers is 24.",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,92,sw,4,97,"38
+
+Explanation:
+To solve this problem, we need to break it down into smaller parts and then combine the results:
+
+1. First, let's",38.0,False
+Qwen/Qwen2.5-1.5B-Instruct,93,sw,36,164,"420 sekunde
+
+To solve this problem, we need to calculate how long it would take for Lee to complete a marathon if he had run at",420.0,False
+Qwen/Qwen2.5-1.5B-Instruct,94,sw,348,103,"120
+
+Explanation:
+To solve this problem, we need to understand that ""kidogo"" means ""times"" in Swahili. So,",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,95,sw,40,83,"160
+
+To solve this problem, we need to find out how many members of the scout troop are in the age group between 18 and",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,96,sw,3,72,"14
+Harry alilala kwa saa 9 usiku uliopita. Rafiki yake James alilala 2/",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,97,sw,12,132,"8
+
+Explanation:
+To solve this problem, we need to understand that Freda's total number of bananas is equal to the sum of her current banana count",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,98,sw,5,166,"40
+
+Explanation:
+Magari yake hii ndipo kama muda, kuna baadhi ya magari (20) yan",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,99,sw,58,184,"36
+
+Mary's total number of children is 36. (Explanation: She had 18 from her first marriage and 2 from her",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,100,sw,175,180,"80
+
+Jerome had a total of 4 men working for him. The first helper from his team gave him 20 kg of peanuts,",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,101,sw,6,170,"15
+
+Solo anahitajika kusoma kurasa 15 siku ya Jumatatu. Ana siku 4 zaid",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,102,sw,26,126,"120
+
+Explanation:
+To solve this problem, we need to understand that John is a farmer who has been working with irrigation for his crops. He",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,103,sw,140,128,"7
+
+Lundo la ukungu litachukua dakika 10 kufunika kila maili 3 za jiji.",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,104,sw,500,90,"900
+
+Poppy had a total of 1000 stamps in her collection. After selling one stamp for every three stamps she kept,",900.0,False
+Qwen/Qwen2.5-1.5B-Instruct,105,sw,20,77,"10
+
+The number of biscuits that were eaten by all children is 10. This can be calculated as follows:
+
+- First, we know that",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,106,sw,72,84,"20
+
+The number of pieces of bread that John ate is 20. 
+
+To arrive at this solution, we first calculate the total number of",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,107,sw,3,226,"285
+
+Explanation:
+To solve this problem, we need to calculate the total number of minutes spent watching TV from Monday to Friday. We know that",285.0,False
+Qwen/Qwen2.5-1.5B-Instruct,108,sw,50,148,"230
+
+Henry alioka biskuti 230 zaidi ya alivyotarajia. (Henry bought 23",230.0,False
+Qwen/Qwen2.5-1.5B-Instruct,109,sw,28,129,"45
+
+Explanation:
+To solve this problem, we need to calculate how much money Kituo cha mafuta will have after buying 10 bags",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,110,sw,45,169,"50
+
+Explanation:
+To solve this problem, we need to find out how many matsanzas (matunda) Beatrice and Marcel had together.",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,111,sw,16,147,"128 sekunde
+
+Mashua hayo yalikuwa yanaingiza lita mbili za maji kwa kila futi",128.0,False
+Qwen/Qwen2.5-1.5B-Instruct,112,sw,24,129,"10
+
+Explanation:
+To solve this problem, we need to understand that the total number of students in the class is given as 4. The teacher",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,113,sw,25,64,"30
+
+Explanation:
+To solve this problem, we need to understand that Ryan has a total of 2 kwa siku (2 sets) of",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,114,sw,6,159,"300
+
+The problem is asking for the weight of a chicken that weighs 1800 grams (pounds) when it's cooked on",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,115,sw,90,163,"30
+
+Explanation:
+To solve this problem, we need to calculate the total amount of money that Sasha would have if she had a 50%",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,116,sw,42,117,"840
+Piga hesabu ya idadi ya vijiko vidogo vya sukari alivyotumia. Katika uw",840.0,False
+Qwen/Qwen2.5-1.5B-Instruct,117,sw,360,74,"180
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how much money John spends on each meal.
+2. Calculate",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,118,sw,4,171,"15
+
+Piga hesabu ya idadi ya kontena ambazo zilinuniwa kutoka nje ya nchi siku ya",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,119,sw,95200,193,"120000
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the total amount of money that Adrien had",120000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,120,sw,240,84,"15
+
+Explanation:
+To solve this problem, we need to understand that the question is asking how many more kilograms of rice Miguel had compared to what he",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,121,sw,27,100,"13
+Explanation: To solve this problem, we need to add the number of tufahas and machungas that Morisette has. Mor",13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,122,sw,48,126,"6
+
+Explanation:
+Sadie had 8 Jumatatu initially.
+She gave away 2 Jumatatu to her friend on Monday.
+So she had",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,123,sw,50,80,"20
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. First, let's calculate how many mailis Rosie had initially",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,124,sw,10,149,"90
+
+Explanation:
+To solve this problem, we need to understand that Jennie has two types of barua - one type with a fixed number of",90.0,False
+Qwen/Qwen2.5-1.5B-Instruct,125,sw,10,220,"7
+
+Explanation:
+Julia had a jar of jam in her kitchen. She was very hungry and needed some jam. She found that plastic jars were easy",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,126,sw,82,97,"44
+
+Explanation:
+To solve this, we need to add the number of fish (kuku) and the number of chickens (samaki) that",44.0,False
+Qwen/Qwen2.5-1.5B-Instruct,127,sw,120,79,"70
+
+The sum of the number of friends Lily has and the number of friends Amy has is 50 + 20 = 70",70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,128,sw,880,152,"35
+
+Explanation:
+To solve this problem, we need to determine the total amount of money Mamake Wells had before she spent any on her purchases.",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,129,sw,10000,108,"3750
+
+Explanation:
+To solve this problem, we need to calculate the total cost of the safari trip for all patients at the hospital.",3750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,130,sw,30,112,"50
+
+Explanation:
+To solve this problem, we need to break it down into smaller steps:
+
+1. First, let's find out how many more",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,131,sw,940,80,"1000
+
+The total amount of money that Joseph had after spending on June was $1000. This is calculated by adding the initial",1000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,132,sw,60,118,"10
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the initial number of people at the carnival.
+   -",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,133,sw,13,104,"27
+
+The number of times Walt picked up his phone between Jumatatu and Jumatano is 27.",27.0,False
+Qwen/Qwen2.5-1.5B-Instruct,134,sw,720,74,"20
+To solve this problem, we need to determine how much money Tom would have left after buying a mango from the market and then calculate how much",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,135,sw,40,97,"15
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many videos Brian has watched.
+2. Calculate how many more",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,136,sw,6,87,"14
+
+The number of days in February for the year when it was a leap year is 14. This information comes from understanding that every four",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,137,sw,29,137,"14.00
+
+To solve this problem, we need to calculate the total cost of the items Rory bought and then subtract the amount he had initially",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,138,sw,105,140,"90
+
+Mark alifanya zoezi jana lenye maswali 75. Alikamilisha zoezi hilo k",90.0,False
+Qwen/Qwen2.5-1.5B-Instruct,139,sw,70,74,"34
+
+Explanation:
+To solve this problem, we need to add the number of pips on a pinkie finger (22) and the number",34.0,False
+Qwen/Qwen2.5-1.5B-Instruct,140,sw,20,92,"8
+
+Explanation:
+To solve this problem, we need to determine how many of the items are not automatic based on the given information:
+
+1. We know",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,141,sw,400,95,"1400
+
+The question asks for the total number of days in a year when considering both children's and adults' birthdays. Since there are",1400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,142,sw,140,93,"30
+
+Explanation:
+To solve this problem, we need to understand that Jordan spent money on a video and then bought more items with the remaining amount of",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,143,sw,16,118,"6
+
+Explanation:
+To solve this problem, we need to calculate the total cost of items purchased by John and then apply a discount of 10%.",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,144,sw,20,269,"92
+
+To solve this problem, we need to calculate the total cost of the items purchased by Kim and then subtract the amount she paid for them from",92.0,False
+Qwen/Qwen2.5-1.5B-Instruct,145,sw,4000,88,"75
+
+The question asks how many sacks of maize John can harvest after harvesting for three days, given that he harvested 10 sacks per day and",75.0,False
+Qwen/Qwen2.5-1.5B-Instruct,146,sw,"2,125",131,"275
+
+Johnny ate 275 pieces of candy.",275.0,False
+Qwen/Qwen2.5-1.5B-Instruct,147,sw,75,232,"45
+
+Explanation:
+To solve this problem, we need to break it down into smaller steps:
+
+1) First, let's find out how many times",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,148,sw,30,113,"36
+
+To solve this problem, we need to calculate how much money Brittany had initially before she spent some on her children's meals and then found out",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,149,sw,16,90,"24
+
+The number of friends that Charlie and James have on Facebook is twice the number of friends that Dorothy has on Facebook. Since Dorothy has 1",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,150,sw,4,193,"180
+
+Explanation:
+To solve this problem, we need to calculate the total time taken by both Steve and Tim to complete their respective tasks.
+
+First",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,151,sw,5,214,"10
+
+Explanation:
+To solve this problem, we need to break it down step by step:
+
+1) First, let's understand what ""kuam",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,152,sw,4,99,"250
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many pieces of candy Carl ate.
+2. Calculate the",250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,153,sw,48,203,"12
+
+The correct answer is 12. 
+
+Explanation:
+Dave had 12 chips before he started eating them. He ate 3 chips",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,154,sw,272,135,"4
+
+Explanation:
+To solve this problem, we need to understand that the total number of students in all three schools is given as 16. We",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,155,sw,280,135,"80
+
+Explanation:
+To solve this problem, we need to calculate the total amount of money Bill earned from selling different items and then determine how much he",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,156,sw,1400,143,"600
+
+Explanation:
+To solve this problem, we need to calculate the total number of bananas that were sold at the market. We know that:",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,157,sw,80,180,"26
+
+Mshindi alikimbia umbali gani zaidi ya aliyeshindwa? (What was the amount of money",26.0,False
+Qwen/Qwen2.5-1.5B-Instruct,158,sw,34,111,"36
+
+Raphael alitumia pesa ngapi kwa kila kitu hii:
+
+4 x $1.5 = $6",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,159,sw,15,107,"7
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of children in the class.
+   - The",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,160,sw,16,107,"24
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for the total number of days between two points in time.",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,161,sw,32,134,"8
+
+Explanation:
+To solve this problem, we need to calculate the total number of items that Anakin and Locsin have together. 
+
+First, let",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,162,sw,92,82,"48
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Calculate the amount of money that was added to the initial amount",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,163,sw,50,136,"17
+
+Explanation:
+
+To solve this problem, we need to calculate the total cost of the vegetables and then subtract the cost of the potatoes from it.",17.0,False
+Qwen/Qwen2.5-1.5B-Instruct,164,sw,15,133,"125
+
+Jackie's total spending on groceries was $125. This is calculated by adding the amount spent on fruits ($35)",125.0,False
+Qwen/Qwen2.5-1.5B-Instruct,165,sw,77,220,"680
+
+Explanation:
+To solve this problem, we need to calculate the total cost of purchasing the necessary items for Elvira's family and then",680.0,False
+Qwen/Qwen2.5-1.5B-Instruct,166,sw,5,132,"6
+
+The number of years that Sandra lived after moving to Spain is 6. 
+
+To arrive at this answer:
+- We start with the initial age",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,167,sw,16,65,"30 years old
+
+To solve this problem, we need to determine how many years ago Seth was born based on the information provided:
+
+1. Umri",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,168,sw,18,52,"6
+
+Jimmy had $10 initially because he gave Ethel $2 and has $8 left after giving her money. Therefore, Jimmy's initial amount",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,169,sw,120,75,"10
+
+Explanation:
+To solve this problem, we need to understand that Pancho Hutembea (Pancho) has a total of 2",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,170,sw,150,112,"100
+
+Explanation:
+To solve this problem, we need to understand that the total value of a set (sare) is equal to the sum",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,171,sw,1210,121,"240
+
+Jake anaona miguu mingapata 240. (240)",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,172,sw,51,112,"10 years old
+
+To solve this problem, we need to determine the age of the caboose (Kuna ndege) based on the information",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,173,sw,18000,174,"1500
+
+Explanation:
+To solve this problem, we need to calculate how much money Jessica spent on her meal at the restaurant. We know that",1500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,174,sw,95,184,"120
+
+Explanation:
+To solve this problem, we need to calculate how many seconds Billy took to eat his entire meal of fish and vegetables. We",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,175,sw,15,123,"18
+
+Explanation:
+To solve this problem, we need to break it down into steps:
+
+1) First, let's calculate how many galonis",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,176,sw,100,95,"120
+
+Explanation:
+To solve this problem, we need to understand that the total number of people (Waa) is given as 24",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,177,sw,350,183,"500
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money Zaid had initially.
+2.",500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,178,sw,122,84,"120
+
+The total number of bananas that Monica has is 120.",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,179,sw,130,87,"23
+Lloyd had $10 initially. He spent 5 on one item and 8 on another, so he has $10 -",23.0,False
+Qwen/Qwen2.5-1.5B-Instruct,180,sw,20,115,"120
+Piga hesabu ya idadi ya kura ambazo yule aliyeshindwa alipata = 80",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,181,sw,160,209,"310
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many pinky fingers Fred has.
+2. Calculate the",310.0,False
+Qwen/Qwen2.5-1.5B-Instruct,182,sw,23,87,"25
+
+Jean ana miaka mingapi 25 zaidi ya nusu ya umri wa miaka. (Jean added 25",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,183,sw,2,291,"15
+
+Explanation:
+To solve this problem, we need to calculate the time difference between two events that happened simultaneously but with different durations and speeds. Let",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,184,sw,25,96,"120
+
+The question asks for the total number of mangoes that Jerry has, given that he has 3 bags with 4 mangoes in",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,185,sw,30,89,"40
+
+The number of fish that were caught is 40. 
+
+This can be determined by understanding that Jenna initially had a certain amount of fish",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,186,sw,5,239,"160
+
+Picha wa kubwa:
+
+Wakati: 17/04/2023
+Kutoka:",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,187,sw,106,80,"96.8
+
+To solve this problem, we need to calculate the amount of money Mendy will have after paying a 2% interest on his",96.8,False
+Qwen/Qwen2.5-1.5B-Instruct,188,sw,50,137,"150
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of the trip without any discounts.
+2.",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,189,sw,34,140,"17.95
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of the items purchased.
+2.",17.95,False
+Qwen/Qwen2.5-1.5B-Instruct,190,sw,360,61,"1
+
+The problem is asking how many times faster John can run a mile compared to his previous speed of running three miles in four minutes. To find this",1.0,False
+Qwen/Qwen2.5-1.5B-Instruct,191,sw,5,81,"14
+Explanation:
+
+To solve this problem, we need to understand that ""wadudu"" in Swahili means ""days"". The phrase """,14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,192,sw,91,83,"40
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many more kilos of potatoes Tom needs to buy.
+2",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,193,sw,24,223,"36
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of flamingos in the photo.
+2",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,194,sw,10,90,"100
+
+The question asks how much money Violetta had left after buying a shirt that cost $2, considering she initially had $5 and spent",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,195,sw,12,80,"4.80
+
+To solve this problem, we need to calculate the total cost of purchasing 8 items where each item costs $1.20",4.8,False
+Qwen/Qwen2.5-1.5B-Instruct,196,sw,120,81,"50
+
+Explanation:
+To solve this problem, we need to understand that Pauni means ""for"" in Swahili and Karoti means ""people",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,197,sw,6277,82,"5000
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of students in the class.",5000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,198,sw,320,153,"30
+
+Explanation:
+To solve this problem, we need to understand that each step involves adding a specific number of Pokemons to the total count from the",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,199,sw,7500,166,"4950
+
+To solve this problem, we need to calculate how much money Mark has after buying a book and paying for advertising space on it.",4950.0,False
+Qwen/Qwen2.5-1.5B-Instruct,200,sw,55,97,"11
+
+Explanation:
+To solve this problem, we need to understand that Baldur is a character from African folklore who has two types of magic - one",11.0,False
+Qwen/Qwen2.5-1.5B-Instruct,201,sw,"114,200",118,"3750
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money after applying the",3750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,202,sw,100,97,"30
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Determine how many zabaibu Josie has after harvesting",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,203,sw,31,210,"10
+
+Explanation:
+To solve this problem, we need to break it down into parts and calculate step by step:
+
+1) First, let's find",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,204,sw,98,131,"38
+
+The question asks for the total number of grains that Janet has, which is given as 38 in the solution. Therefore, the final",38.0,False
+Qwen/Qwen2.5-1.5B-Instruct,205,sw,98,162,"94
+
+Explanation:
+To solve this problem, we need to find the missing number in the sequence of numbers that Mr. Bert has given to Brin",94.0,False
+Qwen/Qwen2.5-1.5B-Instruct,206,sw,860,139,"100
+
+Micheal alifanya kilomita ngapi kwa jumla 100. 
+
+Explanation:
+To solve this",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,207,sw,2600,124,"130
+
+Mfuko wa Joe wa pipi za Halloween unazitiwa 25 za chokoleti na 80 za",130.0,False
+Qwen/Qwen2.5-1.5B-Instruct,208,sw,76,121,"10
+
+Explanation:
+To solve this problem, we need to understand that it's a simple addition of two numbers. The first number is given as",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,209,sw,145,91,"3000
+Piga hesabu ya jumla ya bei ya kila kikombe = 6000 -",3000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,210,sw,10,179,"60
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to find out how much money Sara had",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,211,sw,4,107,"10
+
+Jerry had a total of 7 kuku (3 + 5 = 8). If he had 42 pieces in total and",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,212,sw,5,99,"4.5
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for a value that represents the average of two numbers.",4.5,False
+Qwen/Qwen2.5-1.5B-Instruct,213,sw,250,134,"200
+
+Explanation:
+To solve this problem, we need to understand that the total amount of money Sloane has is $100. Out",200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,214,sw,8,144,"8
+
+Explanation:
+To solve this problem, we need to understand that Jerry and Vidimbwi are working together to collect water for their community. They work",8.0,True
+Qwen/Qwen2.5-1.5B-Instruct,215,sw,44,106,"156
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount spent by Lori.
+2. Subtract the cost",156.0,False
+Qwen/Qwen2.5-1.5B-Instruct,216,sw,220,100,"345
+
+The amount of money that Janeth had left after spending 10% of her initial $2000 is calculated as follows",345.0,False
+Qwen/Qwen2.5-1.5B-Instruct,217,sw,15,74,"11
+
+Explanation:
+To solve this problem, we need to add the number of items in each category:
+
+- Waridio (waridio):",11.0,False
+Qwen/Qwen2.5-1.5B-Instruct,218,sw,45,92,"30
+
+The sum of the ages of Umri and Adrian is 22 years. The age of Harriet was 21 when she was",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,219,sw,54,106,"94
+
+The sum of all the numbers is 251, so Jojo must have 251 - (68 + 1",94.0,False
+Qwen/Qwen2.5-1.5B-Instruct,220,sw,70,97,"25
+
+Explanation:
+To solve this problem, we need to calculate the total time spent on both activities and then find out how much time is left for",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,221,sw,90,124,"30
+
+Explanation:
+To solve this problem, we need to find out how much water was left after Celine used some of it for her garden and",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,222,sw,140,59,"50
+
+The question asks how many more apples are in the jar than oranges, and then it asks what the total number of apples is when you add",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,223,sw,20000,108,"3000
+
+The question asks how much money was saved by saving one extra month's salary instead of two months' salary for a house deposit.",3000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,224,sw,180,112,"42
+
+Carlos na Benji wapenye kwenye ufuo. Kama maelezo au kubadilika, Carlos",42.0,False
+Qwen/Qwen2.5-1.5B-Instruct,225,sw,9,104,"12
+Explanation:
+
+To solve this problem, we need to understand that Andrew traveled from New Jersey to Rochester by car and then back to New Jersey by",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,226,sw,33,124,"50
+
+Explanation:
+To solve this problem, we need to calculate the total number of items James has in his collection of Pokémon cards. We know that",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,227,sw,9,179,"4
+
+To solve this problem, we need to calculate how much money Chad had initially and then subtract the cost of his purchases from that amount. Here's",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,228,sw,1,111,"120
+
+Explanation:
+To solve this, we first need to determine how many times Kalinda can complete a full cycle of 4 minutes in",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,229,sw,21,169,"60
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the amount of money that was not spent on the farm.
+2",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,230,sw,"276,000",108,"34000
+
+The total amount of money that Mark has is calculated by adding the initial amount he spent on the trip to the additional amount he",34000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,231,sw,50,109,"30
+
+Explanation:
+To solve this problem, we need to break it down step by step:
+
+1. On Friday, Kylie bought 5 more bags",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,232,sw,75,89,"1250
+
+Explanation:
+To solve this problem, we need to understand that the question is asking for the total amount of money (piga)",1250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,233,sw,12,103,"12
+
+The number of days in March is 31, and since it's a leap year (which occurs every four years), February has",12.0,True
+Qwen/Qwen2.5-1.5B-Instruct,234,sw,21,106,"18
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Identify the total number of items (kupanda) that",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,235,sw,10,102,"16
+
+Explanation:
+To solve this problem, we need to determine how many pizzas John can buy with his money after purchasing a certain number of pizzas and",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,236,sw,31,125,"10
+
+Explanation:
+To solve this problem, we need to understand that Ram Hutumia Kalamu Nyingi means ""I am a student",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,237,sw,90,94,"30
+
+To solve this problem, we need to follow these steps:
+
+1. Identify the initial amount of money Johnny has.
+   - Johnny starts with",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,238,sw,68,75,"40
+Explanation: To solve this problem, we need to follow these steps:
+
+1. Identify the given information:
+   - Mary is older than Joan",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,239,sw,280,163,"600
+
+The final numeric answer is 600.",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,240,sw,21,66,"28
+Explanation:
+To solve this problem, we need to understand that ""pipi"" in Swahili means ""to eat"" or ""to",28.0,False
+Qwen/Qwen2.5-1.5B-Instruct,241,sw,6,79,"120
+Explanation:
+
+To solve this problem, we need to follow these steps:
+
+1. Identify the number of items in each group:
+   -",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,242,sw,3,116,"10
+
+Explanation:
+To solve this problem, we need to follow these steps:
+
+1. Determine how many more days Mike had compared to Ali.",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,243,sw,250,115,"2400
+
+Jason ana mpango wa simu wa dakika 1000 kila mwezi. Kila siku an",2400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,244,sw,20,125,"18
+
+Explanation:
+Griffin initially had 24 chips. After Kyle took 5 chips from him, Griffin was left with 24 -",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,245,sw,7,131,"16
+
+Explanation:
+To solve this problem, we need to understand that the total number of fish in both lakes is given as 32. We",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,246,sw,27000,163,"375
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money Jean spent on souvenirs.",375.0,False
+Qwen/Qwen2.5-1.5B-Instruct,247,sw,32,164,"80
+
+To solve this problem, we need to add up all the amounts of money that Isabelle spent on different items:
+
+- Keke (k",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,248,sw,300,76,"30
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many more mafuko (fish) are needed to reach",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,249,sw,"5,600",117,"6800
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many biskuits each person ate.
+2.",6800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,0,bn,18,308,"340
+
+To solve this problem, we need to calculate how much money Jeneet earns from selling leftover popcorn after accounting for his expenses and donations",340.0,False
+Qwen/Qwen2.5-1.5B-Instruct,1,bn,3,131,"4
+
+To solve this problem, we need to understand that a ""পোশাক"" (shirt) is typically made up of multiple layers",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,2,bn,70000,204,"30000
+
+To solve this problem, we need to calculate the profit made by Joss after buying and selling the house. 
+
+First,",30000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,3,bn,540,176,"180 মিটার
+
+To solve this problem, we need to multiply the number of times James runs in a week (3)",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,4,bn,20,427,"60
+
+To solve this problem, we need to calculate how many more cups of food (sugar, milk and bread) are needed for the remaining",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,5,bn,64,251,"4800
+
+To solve this problem, we need to calculate the total cost of buying 16 cans of food at a discounted price per can",4800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,6,bn,260,255,"160
+
+To solve this problem, let's break it down step by step:
+
+1) Let x be the number of beds Charles has.",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,7,bn,160,315,"160 মিনিট
+
+To solve this problem, we need to calculate how long it will take for Karl to download the file again",160.0,True
+Qwen/Qwen2.5-1.5B-Instruct,8,bn,45,467,"150 মাইল
+
+To solve this problem, we need to calculate the distance traveled by Jan in each segment of his journey and then",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,9,bn,460,262,"630
+
+To solve this problem, we need to calculate how much money Eliza earns in a week based on her work schedule and the additional payment",630.0,False
+Qwen/Qwen2.5-1.5B-Instruct,10,bn,366,272,"120
+
+To solve this problem, we need to calculate the total number of downloads for each month and then sum them up.
+
+1. **First",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,11,bn,694,200,417 ডজন,417.0,False
+Qwen/Qwen2.5-1.5B-Instruct,12,bn,13,287,"24
+
+To solve this problem, we need to calculate how many years it will take for Carlos to sell all his lemons and cover the cost of",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,13,bn,18,307,"10
+
+To solve this problem, we need to break it down step by step:
+
+1. First, let's identify how many houses Melanai",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,14,bn,60,220,"55
+
+To solve this problem, we need to calculate the percentage of students who are not in any specific dance class and then subtract that from 1",55.0,False
+Qwen/Qwen2.5-1.5B-Instruct,15,bn,125,407,"3400
+
+To solve this problem, we need to calculate the difference in profit between the two options and then determine which option yields a higher profit",3400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,16,bn,230,274,230 মাইল,230.0,True
+Qwen/Qwen2.5-1.5B-Instruct,17,bn,57500,265,"4800
+
+To solve this problem, we need to calculate the total earnings of the teacher for a year based on the given conditions:
+
+1.",4800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,18,bn,7,116,"120
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many days are in a month.
+2. Calculate the",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,19,bn,6,301,"8
+
+To solve this problem, we need to calculate the average speed of Maria's walking and then determine how much further she needs to walk at that speed",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,20,bn,15,277,"6
+
+To solve this problem, let's break it down step by step:
+
+1) We start with 10 liters of orange juice.
+2)",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,21,bn,14,233,"8
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the age difference between Remand and Samanth.
+2. Calculate how",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,22,bn,7,271,"14
+
+To solve this problem, we need to calculate the total number of DVDs sold by Vijay on Monday (Mangal Bahr).",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,23,bn,8,168,"40
+
+To determine how much smaller the cloud becomes from 1:00 PM to 5:00 PM, we need to calculate the",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,24,bn,26,164,"16 টাকা
+
+Final Answer: 16",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,25,bn,2,266,"6
+
+To solve this problem, we need to break it down into smaller parts and calculate step by step:
+
+1) First, let's find out how",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,26,bn,243,246,"189
+
+To solve this problem, we need to calculate the total cost of each type of clothing and then sum them up:
+
+1. Cost of",189.0,False
+Qwen/Qwen2.5-1.5B-Instruct,27,bn,16,228,"3600
+
+To solve this problem, we need to calculate the total cost of purchasing the required number of cartons of apples for Sinthia",3600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,28,bn,25,236,"30
+
+To solve this problem, we need to calculate the total distance traveled by Hiren before he reached his destination and then subtract the distance covered in",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,29,bn,104,332,"108
+
+To solve this problem, let's break it down step by step:
+
+1) We know that one of the hilt jute bags",108.0,False
+Qwen/Qwen2.5-1.5B-Instruct,30,bn,109,176,"35
+
+To solve this problem, we first need to determine the current age of both Daryl and Alan based on their ratio and total combined age.",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,31,bn,80,310,"140
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to find out how many jalis",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,32,bn,35,217,"30
+
+To solve this problem, we need to calculate the total time spent by the person watching all the dogs for a week. 
+
+Given:
+-",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,33,bn,70,145,"80
+
+To solve this problem, we can set up an equation based on the information given:
+
+Let x be the number of silver amulets in",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,34,bn,23,193,"36
+
+To solve this problem, let's break it down step by step:
+
+1) We know that Remend has half as many rings as Ar",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,35,bn,9,193,"160
+
+To solve this problem, we need to calculate the total points scored by Mike in both sessions:
+
+1. First session:
+   - Time",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,36,bn,75,168,"60
+
+To solve this problem, we need to calculate the total cost of buying 2 chocolates and then multiply it by the number of days (3",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,37,bn,2,304,"4
+
+To solve this problem, we need to calculate how many sets of legos are left after accounting for all the games bought and remaining money.",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,38,bn,10,180,"120 মাইল/দিন
+
+To solve this problem, we need to calculate the total distance covered by Jan in a week",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,39,bn,18,316,"180
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's find out how many miles per hour",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,40,bn,8,184,"2
+
+To determine how many years ago Brandan's iPhone was in poor condition compared to Ben's iPhone, we need to follow these steps:
+
+1.",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,41,bn,200,629,"800 ফুট
+
+To solve this problem, we need to understand that the distance from the dragon's head to the fireball is",800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,42,bn,26,377,"20
+
+To solve this problem, we need to break it down into steps:
+
+1. First, calculate how many apples were eaten by the guests:",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,43,bn,48,293,"600
+
+To solve this problem, we need to calculate how many calories are consumed in a day and then determine how much of that can be met",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,44,bn,20,287,"400
+
+To solve this problem, we need to calculate the total revenue and subtract the cost of materials from it:
+
+1. First, let's",400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,45,bn,104,458,"168 ঘণ্টা
+
+To solve this problem, we need to calculate the total time spent writing blogs over a week based on the",168.0,False
+Qwen/Qwen2.5-1.5B-Instruct,46,bn,163,369,"140
+
+To solve this problem, let's break it down step by step:
+
+1) Initially, Candice had 80 post-it notes",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,47,bn,800,206,"300
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the cost of a lal (red) tie.
+2",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,48,bn,8,182,"120
+
+To solve this problem, we need to convert both measurements into the same unit and then perform a simple calculation.
+
+Step 1: Convert",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,49,bn,30,195,"60
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the total number of units in the building.
+2. Calculate how",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,50,bn,294,179,"1008 টি
+
+To determine how many packages of doughnuts (upcogs) Mr. Lye can sell per week, we",1008.0,False
+Qwen/Qwen2.5-1.5B-Instruct,51,bn,5,184,"2.5 ঘণ্টা
+
+To solve this problem, we need to calculate the time taken for the jolly to travel from one end",2.5,False
+Qwen/Qwen2.5-1.5B-Instruct,52,bn,15,266,"60
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's calculate how much weight is added by the",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,53,bn,40,488,"320
+
+To solve this problem, we need to calculate the total earnings for both days and then find the difference between them.
+
+For Monday:
+-",320.0,False
+Qwen/Qwen2.5-1.5B-Instruct,54,bn,40,439,"36
+
+To solve this problem, we need to break it down into steps:
+
+1) The first part of the question states that there are 7",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,55,bn,14,186,"15
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many lollipops are left after Jine eats",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,56,bn,3,201,"6
+
+To solve this problem, we need to determine how many times Peter can see a movie given his budget and ticket prices. Here's the step-by",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,57,bn,83,304,"24
+
+To solve this problem, we need to determine how many boxes can be loaded onto a truck without exceeding its weight limit of 500",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,58,bn,57,352,"41.00
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of the order before any additional fees",41.0,False
+Qwen/Qwen2.5-1.5B-Instruct,59,bn,187,160,"134
+
+To solve this problem, we need to find out how many raspberries are in each basket and then multiply that by the number of baskets",134.0,False
+Qwen/Qwen2.5-1.5B-Instruct,60,bn,17,147,"37
+
+The number of good chocolates is 37.",37.0,False
+Qwen/Qwen2.5-1.5B-Instruct,61,bn,1430,212,"2100
+
+To solve this problem, we need to break it down into steps:
+
+1. First, calculate how much Genet spent on creating",2100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,62,bn,25000,267,"175000
+
+To solve this problem, we need to calculate the total amount of money Mr. Mars will earn over his career and then",175000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,63,bn,1596,334,"280
+
+To solve this problem, we need to calculate the total amount of money Elina received from Stream Company over a year. 
+
+First,",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,64,bn,300,423,"80
+
+To solve this problem, we need to calculate how many miles per gallon (mpg) Sofiya's car can travel with a full tank",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,65,bn,36,206,"168 ঘণ্টা
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. First, let's",168.0,False
+Qwen/Qwen2.5-1.5B-Instruct,66,bn,48,345,"20
+
+To solve this problem, we need to calculate the total number of people involved in the tournament:
+
+1. Each school sends one coach for each",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,67,bn,595,209,"200
+
+To solve this problem, we need to determine how many gold coins are in the chest based on the given information:
+
+1. There are",200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,68,bn,36,203,"12
+
+To solve this problem, we need to follow these steps:
+
+1. Let's denote the number of boys as B and the number of girls",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,69,bn,60,220,"60
+
+To solve this problem, we need to calculate how much money Baily had at the beginning and then subtract the amount he spent on the weekly",60.0,True
+Qwen/Qwen2.5-1.5B-Instruct,70,bn,7425,223,"2700
+
+To solve this problem, we need to calculate the total number of classes Mr. Jooji teaches in a month and then multiply",2700.0,False
+Qwen/Qwen2.5-1.5B-Instruct,71,bn,60,235,"40
+
+To solve this problem, we need to follow these steps:
+
+1. Identify the number of instructions in each recipe.
+   - The first recipe",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,72,bn,221,226,"190
+
+To solve this problem, we need to calculate the total earnings from both products sold by Tami.
+
+First, let's find out how",190.0,False
+Qwen/Qwen2.5-1.5B-Instruct,73,bn,255,207,"4800
+
+To solve this problem, we need to calculate the total amount of money Shila will receive after three months with a monthly interest rate",4800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,74,bn,88,491,"63.05
+
+To solve this problem, we need to calculate the total revenue from selling each type of fruit and then sum them up.
+
+For",63.05,False
+Qwen/Qwen2.5-1.5B-Instruct,75,bn,60,285,"8
+
+To solve this problem, we need to understand that the area of a square is given by side length squared (A = s^2). The",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,76,bn,5,346,"55
+
+To solve this problem, we need to calculate how many days it takes for the dog owner to run out of food in a single bag and",55.0,False
+Qwen/Qwen2.5-1.5B-Instruct,77,bn,100,228,"1600
+
+To solve this problem, we need to follow these steps:
+
+1. Let's denote the amount of landraces that Reman",1600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,78,bn,6,158,"450
+
+To solve this problem, we need to calculate the total cost of purchasing 18 flowers at different rates and then find out how much",450.0,False
+Qwen/Qwen2.5-1.5B-Instruct,79,bn,70,211,70,70.0,True
+Qwen/Qwen2.5-1.5B-Instruct,80,bn,10,143,18 লিটার,18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,81,bn,17,287,"4
+
+To solve this problem, we need to follow these steps:
+
+1. Start with the initial number of steelers that Charlie had.
+   - Initial",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,82,bn,623,132,"137 পাউন্ড
+
+Final Answer:
+137",137.0,False
+Qwen/Qwen2.5-1.5B-Instruct,83,bn,600,166,"600
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of gourds (golps)",600.0,True
+Qwen/Qwen2.5-1.5B-Instruct,84,bn,15,145,"30
+
+To solve this problem, we need to find out how many games were won and lost by the football team. We know that they played a",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,85,bn,44,401,"17
+
+To solve this problem, we need to calculate how many times Jinn has grown since he was born until now. We know that:
+
+-",17.0,False
+Qwen/Qwen2.5-1.5B-Instruct,86,bn,22,389,"13
+
+To solve this problem, we need to calculate how many times the alarm bell rings in total based on the given information:
+
+1. The first",13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,87,bn,9360,341,"32400
+
+To solve this problem, we need to calculate Sivakumar's annual salary after a period of five years and then apply",32400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,88,bn,8000,193,"96000
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many records were sold by Marilyn.
+2.",96000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,89,bn,24,274,"320
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many people are actually contributing money for the gift.
+2",320.0,False
+Qwen/Qwen2.5-1.5B-Instruct,90,bn,225,366,"300
+
+To solve this problem, we need to calculate the total amount of flour needed for both children and adults at the picnic.
+
+First, let",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,91,bn,28,204,"12
+
+To solve this problem, let's break it down step by step:
+
+1. We know that in Mars' case, Jana has three",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,92,bn,4,237,"37
+
+To solve this problem, we need to determine the ages of each child based on the given information and then calculate Jyakson's age",37.0,False
+Qwen/Qwen2.5-1.5B-Instruct,93,bn,36,360,"26
+
+To solve this problem, we need to calculate the time it takes for both Jerry and Li to cover a distance of 400 meters",26.0,False
+Qwen/Qwen2.5-1.5B-Instruct,94,bn,348,244,"42
+
+To solve this problem, we need to follow these steps:
+
+1. Let's denote the number of cats as C and the number of dogs",42.0,False
+Qwen/Qwen2.5-1.5B-Instruct,95,bn,40,142,40 মেয়ে,40.0,True
+Qwen/Qwen2.5-1.5B-Instruct,96,bn,3,200,"6
+
+To solve this problem, we need to calculate how much time Hary slept compared to James and then find out how many more hours Hary slept",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,97,bn,12,286,"8
+
+To solve this problem, we need to understand that when Freda creates a certain amount of sugar using ketchup and tomato paste, she reduces the",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,98,bn,5,409,"10
+
+To solve this problem, let's break it down step by step:
+
+1) We know that initially there were 30 cars on the",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,99,bn,58,393,"36
+
+To solve this problem, let's break it down step by step:
+
+1) Initially, Merei had 18 new baby goats",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,100,bn,175,413,"90
+
+To solve this problem, we need to calculate the total number of times the doorbell was rung by all four friends combined. 
+
+First",90.0,False
+Qwen/Qwen2.5-1.5B-Instruct,101,bn,6,344,"36
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to calculate how many pages Sololearn",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,102,bn,26,331,"12
+
+To solve this problem, we need to break down the information given and calculate the total number of glasses of water John drinks in a week.",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,103,bn,140,292,"84
+
+To solve this problem, we need to calculate the total distance that needs to be covered by the ship and then divide it by the speed of",84.0,False
+Qwen/Qwen2.5-1.5B-Instruct,104,bn,500,207,"250
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's understand what ""one-third"" means",250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,105,bn,20,167,"10
+
+To solve this problem, we need to understand that ""খেয়েছে"" in Bengali means ""eat"". So",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,106,bn,72,172,"280 ডঃ
+
+To solve this problem, we need to calculate the volume of each box and then sum them up. The formula for",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,107,bn,3,500,"4
+
+To solve this problem, we need to calculate how many episodes of TV shows Franki watched on each day and then sum them up for all days",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,108,bn,50,426,"30
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many more kakis Hiren wants to bake than he has",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,109,bn,28,288,"6.00
+
+To solve this problem, we need to calculate the total cost of gas for a customer who buys 10 gallons from the station",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,110,bn,45,423,"50
+
+To solve this problem, we need to calculate the average number of rolls that both Marcell and Vityaz can eat together after one of",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,111,bn,16,324,"1280
+
+To solve this problem, we need to calculate how much water was spilled when the bottle fell from the height of the tree and hit",1280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,112,bn,24,361,"9
+
+To solve this problem, we need to understand that each day, one of the three teachers uses the whiteboard for a lesson and then writes on",9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,113,bn,25,126,"30
+
+To solve this problem, we need to calculate the total number of flowers after a certain period and then add the additional flowers that grew during that",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,114,bn,6,311,"2400
+
+To solve this problem, let's break it down step by step:
+
+1) First, we know that Jāmal has",2400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,115,bn,90,462,"3000
+
+To solve this problem, let's break it down step by step:
+
+1) First, calculate the cost of the remaining boards:",3000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,116,bn,42,228,"84 পরিমাণ
+
+To solve this problem, we need to determine how much of each ingredient (chocolate milk and cups)",84.0,False
+Qwen/Qwen2.5-1.5B-Instruct,117,bn,360,134,"180
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many children Jana has.
+   - We know that",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,118,bn,4,352,"15
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of containers used on the first day.
+2. Calculate",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,119,bn,95200,359,"128000
+
+To solve this problem, let's break it down step by step:
+
+1) Let A be Adrain's initial salary",128000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,120,bn,240,178,"180
+
+To solve this problem, we need to calculate how many pages Miguel uses in a month based on the given information:
+
+1. Mig",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,121,bn,27,222,"36
+
+To solve this problem, we need to calculate the total number of fruits that Marisette and Kaylee have together. 
+
+First, let",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,122,bn,48,290,"64
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's calculate how many hours Sadi slept on",64.0,False
+Qwen/Qwen2.5-1.5B-Instruct,123,bn,50,171,"420
+
+To solve this problem, we need to calculate the total distance covered by Raj in a given time period when he travels at different speeds.",420.0,False
+Qwen/Qwen2.5-1.5B-Instruct,124,bn,10,400,"24
+
+To solve this problem, we need to determine how many letters were written before the last three letters that required a stamp. We know that out",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,125,bn,10,544,"7
+
+To solve this problem, let's break it down step by step:
+
+1. Initially, Jolly had three chaps (chamiches",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,126,bn,82,227,"104
+
+To solve this problem, we need to determine how many sambhar and fish sambhar dishes were ordered by Dilan. Let",104.0,False
+Qwen/Qwen2.5-1.5B-Instruct,127,bn,120,189,"70
+
+To solve this problem, we need to determine how many friends Lily has in total after her new school started and then find out how many of",70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,128,bn,880,345,"360$ To solve this problem, let's break it down step by step:
+
+1) Let's denote the price of a marzipan as",360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,129,bn,10000,263,"3000
+
+To solve this problem, we need to calculate the total income generated by both the hospital and the doctors for a day and then subtract",3000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,130,bn,30,293,"20
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of employees remaining after hiring new ones.
+2. Determine",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,131,bn,940,117,"1100
+
+To solve this problem, we need to calculate the total amount of money Joseph spent in June and July.
+
+In June, Joseph's",1100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,132,bn,60,287,"30
+
+To solve this problem, we need to break it down into steps:
+
+1. Calculate how many times each person rolled their dice.
+   -",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,133,bn,13,212,"20 মাইল
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's find out how",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,134,bn,720,140,"27000
+
+To solve this problem, we need to calculate how much money Tamee earns in a year by considering her monthly earnings and",27000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,135,bn,40,234,"10
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many video games Brayan has compared to Bavi.",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,136,bn,6,188,"18
+
+The number of female unicorns in the UK is 18. To find this, we first calculate the total number of unicorns in",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,137,bn,29,242,"14.80
+
+To solve this problem, we need to calculate the total cost of the order before any discounts and then apply the discount for the",14.8,False
+Qwen/Qwen2.5-1.5B-Instruct,138,bn,105,338,"25
+
+To solve this problem, we need to determine how many questions Mark missed in each test and then calculate the total number of unanswered questions for both",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,139,bn,70,174,"38
+
+To solve this problem, we start by understanding that there are 22 more gopalganesh than nilgavale in the",38.0,False
+Qwen/Qwen2.5-1.5B-Instruct,140,bn,20,169,60%,60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,141,bn,400,190,"1400
+
+To solve this problem, we need to break it down into smaller steps and use the given information:
+
+1. We know that there",1400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,142,bn,140,242,"700
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. Determine how many hours a day Jordon spends on",700.0,False
+Qwen/Qwen2.5-1.5B-Instruct,143,bn,16,243,"57.8
+
+To solve this problem, we need to calculate the total cost of all items and then apply a 10% discount to find",57.8,False
+Qwen/Qwen2.5-1.5B-Instruct,144,bn,20,631,"16
+
+To solve this problem, we need to calculate the total revenue and then subtract it from the total expenses to find the profit. Here's how",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,145,bn,4000,162,"2400
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many anarsh are produced in one hectare",2400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,146,bn,"2,125",290,"2750
+
+To solve this problem, we need to calculate the total number of tiles that Jini has in her box and then determine how many",2750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,147,bn,75,541,"45
+
+To solve this problem, let's break it down step by step:
+
+1) In the first 6 hours:
+   - The number of",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,148,bn,30,257,"18
+
+To solve this problem, we need to calculate how much money Brittan's mother spent on tickets for both children and adults. 
+
+Firstly",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,149,bn,16,193,"36
+
+Final Answer: 36",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,150,bn,4,457,"15 মিনিট
+
+To solve this problem, we need to calculate the time it takes for both Steve and Tim to reach their respective",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,151,bn,5,497,"100
+
+To solve this problem, we need to calculate the total cost of renting bicycles for the day based on the given information:
+
+1. First",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,152,bn,4,207,"100
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. **Determine the number of kites Charles bought",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,153,bn,48,531,"12
+
+To solve this problem, let's break it down step by step:
+
+1. **Initial Calculation**: 
+   - Dev ate 4 pieces",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,154,bn,272,262,"30
+
+To solve this problem, we need to calculate the total number of hours Kimmu spends in class during a semester and then convert that into",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,155,bn,280,270,"540
+
+To solve this problem, we need to calculate the total length of all the items that Billy has collected:
+
+- Length of each roll (",540.0,False
+Qwen/Qwen2.5-1.5B-Instruct,156,bn,1400,310,"800
+
+To solve this problem, we need to calculate the total number of orders that the chicken farmer needs to place for a month. 
+
+First",800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,157,bn,80,451,"26 বার
+
+To solve this problem, we need to calculate the total number of times both Blak and Kelie have run around the",26.0,False
+Qwen/Qwen2.5-1.5B-Instruct,158,bn,34,250,37 টাইস,37.0,False
+Qwen/Qwen2.5-1.5B-Instruct,159,bn,15,249,"7
+
+To solve this problem, we need to follow these steps:
+
+1. Start with the initial number of bicycle wheels, which is 11.",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,160,bn,16,213,"28 ফুট
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the amount of water in the tank on",28.0,False
+Qwen/Qwen2.5-1.5B-Instruct,161,bn,32,268,"14
+
+To solve this problem, we need to calculate the total number of fish caught by both Anakini and Laksin. 
+
+First, let",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,162,bn,92,150,"24
+
+To determine the final price of a watch after it has increased by 20% over a period of 36 months, we can",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,163,bn,50,236,"62
+
+To solve this problem, we need to calculate the total cost of all the games in the house. We know that:
+
+1. There are",62.0,False
+Qwen/Qwen2.5-1.5B-Instruct,164,bn,15,329,"120
+
+To solve this problem, we need to calculate how much more money the accountant would have if he hires a bookkeeper instead of doing it",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,165,bn,77,505,"186
+
+To solve this problem, we need to calculate how much money is left after buying the computer accessories and subtract it from the total budget of",186.0,False
+Qwen/Qwen2.5-1.5B-Instruct,166,bn,5,365,"45
+
+To solve this problem, we need to calculate how many times Sandrak needs to use his spoon for each activity and then sum up the",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,167,bn,16,111,"7
+
+The sum of their ages is 28 after 2 years.
+So, their current age = (28 - 2) /",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,168,bn,18,126,"10
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how much more money Eathel has compared to Jimi.",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,169,bn,120,123,"60 মাইল
+
+Final Answer:
+60",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,170,bn,150,249,"100
+
+To solve this problem, we need to calculate the total cost of a uniform and a jacket for each unit (uniform) and then multiply",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,171,bn,1210,226,"240
+
+To solve this problem, we need to calculate the total number of paws (p) that Jek found in the jungle:
+
+1",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,172,bn,51,266,"32
+
+To solve this problem, we need to follow these steps:
+
+1. Let's denote S as Syali's age.
+2. According to",32.0,False
+Qwen/Qwen2.5-1.5B-Instruct,173,bn,18000,314,"18000
+
+To solve this problem, we need to calculate how much money Jessi would owe if she borrowed at the highest interest rate of",18000.0,True
+Qwen/Qwen2.5-1.5B-Instruct,174,bn,95,413,"120
+
+To solve this problem, we need to calculate how long it takes for Vili to complete his task of cutting and packing all the boxes",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,175,bn,15,284,"18
+
+To solve this problem, we need to calculate the total cost of producing and selling each type of drink (juice and lemonade) for",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,176,bn,100,178,"160
+
+The number of girls in the Chinese team is 160. 
+
+Final Answer: 160",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,177,bn,350,378,5800$,5800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,178,bn,122,227,"68
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many kaka (kangaroo) Manik has.",68.0,False
+Qwen/Qwen2.5-1.5B-Instruct,179,bn,130,186,"23
+
+To solve this problem, we need to calculate the total number of hours that Loyal spent studying mathematics over two weeks. 
+
+First, let",23.0,False
+Qwen/Qwen2.5-1.5B-Instruct,180,bn,20,252,"160
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the total number of students in the class.
+2. Calculate",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,181,bn,160,525,"100
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many lollipops Fred ordered.
+2. Calculate",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,182,bn,23,170,"45
+
+To solve this problem, let's break it down step by step:
+
+1) Let J = Jinhua's age
+2) Let",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,183,bn,2,593,"120
+
+To solve this problem, we need to calculate the time taken by each team to complete a lap and then find out which team is faster",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,184,bn,25,192,"125
+
+To solve this problem, we need to understand that Jerry is using a combination of three directions and two numbers to create a larger number.",125.0,False
+Qwen/Qwen2.5-1.5B-Instruct,185,bn,30,214,"40
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many apples Jena's mother has.
+2. Calculate how",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,186,bn,5,555,"8
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to find out how many khadas (kh",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,187,bn,106,189,"6.4
+
+To solve this problem, we need to calculate the amount of money that Mandi owes Benedict after a 3-month grace period with an",6.4,False
+Qwen/Qwen2.5-1.5B-Instruct,188,bn,50,276,"10
+
+To solve this problem, let's break it down step by step:
+
+1) The profit per unit is calculated as:
+   Profit = Selling",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,189,bn,34,304,"17.68
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to find out how much",17.68,False
+Qwen/Qwen2.5-1.5B-Instruct,190,bn,360,124,"18
+
+To solve this problem, we need to determine how many pichas (a unit of measurement) Jana can process in one hour given",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,191,bn,5,171,"10.5
+
+To determine how much pigeon food (poachamak) a group of ten pigeons needs per day, we can follow these",10.5,False
+Qwen/Qwen2.5-1.5B-Instruct,192,bn,91,195,"40
+
+To solve this problem, we need to calculate how many trees Tameya has left after accounting for both the growth and loss of trees over",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,193,bn,24,604,"36
+
+To solve this problem, we need to calculate the total number of plastic flasks added on both Tuesday and Wednesday:
+
+On Tuesday:
+Number of",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,194,bn,10,175,"100
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many new crayons are needed.
+2. Calculate the",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,195,bn,12,151,"9.60
+
+To solve this problem, we need to find out how much one pen costs and then multiply it by 8 since there are",9.6,False
+Qwen/Qwen2.5-1.5B-Instruct,196,bn,120,175,"160
+
+To solve this problem, we need to calculate how much gajra is left after distributing it among all restaurants. 
+
+Given:
+-",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,197,bn,6277,182,"5297
+
+The number of children in Sodha city is 5297.",5297.0,False
+Qwen/Qwen2.5-1.5B-Instruct,198,bn,320,380,"160
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of cards in the second month.
+2. Determine",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,199,bn,7500,426,"25000
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many words Mark writes in a week.",25000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,200,bn,55,200,"105
+
+To solve this problem, we need to calculate the total amount of water collected by Baldu every day. 
+
+Baldu collects 5",105.0,False
+Qwen/Qwen2.5-1.5B-Instruct,201,bn,"114,200",258,"63000
+
+To solve this problem, we need to calculate the total amount of money that Mr. Kumar earned in a year after receiving his",63000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,202,bn,100,225,"100 ব্যারেল ওয়াইন
+
+To solve this problem, we need to calculate how much",100.0,True
+Qwen/Qwen2.5-1.5B-Instruct,203,bn,31,492,"16
+
+To solve this problem, we need to break it down into smaller steps:
+
+1) Karl eats one sandwich with two slices of cheese per day",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,204,bn,98,236,"48
+
+To solve this problem, we need to calculate the total number of colored pencils (cylinders) in each color category and then sum them",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,205,bn,98,330,"85
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the average score of the first five tests.
+2. Determine the",85.0,False
+Qwen/Qwen2.5-1.5B-Instruct,206,bn,860,354,"1470
+
+To solve this problem, we need to calculate the total distance Michael has traveled using his motorcycle over a period of time. 
+
+First",1470.0,False
+Qwen/Qwen2.5-1.5B-Instruct,207,bn,2600,235,"1600
+
+To solve this problem, we need to calculate the total weight of the candy bar and apple candies in the jar. 
+
+First,",1600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,208,bn,76,289,"20
+
+To solve this problem, let's break it down step by step:
+
+1) On Monday (Rosh), Roska bought 4 cakes",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,209,bn,145,146,"4800
+
+To solve this problem, let's break it down step by step:
+
+1) Let x be the price of one cup.
+2",4800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,210,bn,10,446,"6
+
+To solve this problem, let's break it down step by step:
+
+1) First, we need to calculate how much money the child will earn",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,211,bn,4,257,"18
+
+To solve this problem, we need to determine how many lal murgi (red pigeons) are on Jerry's farm given that",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,212,bn,5,204,"20
+
+To solve this problem, we need to calculate how many hours Gairy can spend at his park based on the given information:
+
+1. The",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,213,bn,250,307,"250
+
+To solve this problem, we need to find out how many people visited the store on the third day given that there were initially 1",250.0,True
+Qwen/Qwen2.5-1.5B-Instruct,214,bn,8,307,"16 গ্যালন
+
+To solve this problem, let's break it down step by step:
+
+1) Initially, both jala",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,215,bn,44,217,"40
+
+To determine how many hours Lorry needs to work for the items, we can use the following steps:
+
+1. Calculate the total cost of",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,216,bn,220,220,"4800
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money Jenith will receive after applying",4800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,217,bn,15,155,"15
+
+To solve this problem, let's break it down step by step:
+
+1) We know that there are 4 gollas in the",15.0,True
+Qwen/Qwen2.5-1.5B-Instruct,218,bn,45,212,"30
+
+To solve this problem, we need to follow these steps:
+
+1. Determine Haryet's age.
+2. Calculate Adrain's age",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,219,bn,54,294,"94
+
+To solve this problem, let's denote the points scored by each person as follows:
+- Naina = 68
+- Sonia =",94.0,False
+Qwen/Qwen2.5-1.5B-Instruct,220,bn,70,228,"240 মিনিট
+
+To solve this problem, we need to calculate the total time spent on solving both types of problems and then",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,221,bn,90,249,360 লিটার,360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,222,bn,140,149,"130
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many pittanijya (pittaniy",130.0,False
+Qwen/Qwen2.5-1.5B-Instruct,223,bn,20000,213,"30000
+
+To solve this problem, we need to calculate the total amount of money spent by the company on advertising over two years.",30000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,224,bn,180,337,"240
+
+To solve this problem, we need to calculate the total cost of transportation for both Charles and Benji based on their usage patterns.
+
+1",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,225,bn,9,320,"3
+
+To solve this problem, we need to break it down into steps:
+
+1) First, let's find out how long it takes for a car",3.0,False
+Qwen/Qwen2.5-1.5B-Instruct,226,bn,33,334,"56
+
+To solve this problem, we need to calculate the probability of selecting a card type that is not one of the cards James has already chosen or",56.0,False
+Qwen/Qwen2.5-1.5B-Instruct,227,bn,9,462,"4.75
+
+To solve this problem, we need to calculate the total cost of the order and then subtract any discounts or payments made with a gift",4.75,False
+Qwen/Qwen2.5-1.5B-Instruct,228,bn,1,305,"9
+
+To solve this problem, we need to determine how long it will take for both Kalinda and her mother to complete the entire page together.",9.0,False
+Qwen/Qwen2.5-1.5B-Instruct,229,bn,21,395,"60 টি
+
+To solve this problem, let's break it down step by step:
+
+1) Initially, there were 120 small",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,230,bn,"276,000",207,"36000
+
+To solve this problem, we need to calculate the total cost of purchasing 12 cars and add the additional expenses for registration",36000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,231,bn,50,334,"100
+
+To solve this problem, let's break it down step by step:
+
+1) First, we know that Robert (R) has collected",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,232,bn,75,205,"250
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many pappadums are in half of the total",250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,233,bn,12,232,"12
+
+To solve this problem, we need to break it down step by step:
+
+1. We start with 36 pangurins.
+2",12.0,True
+Qwen/Qwen2.5-1.5B-Instruct,234,bn,21,294,"120
+
+To solve this problem, we need to calculate how many loaves of bread are required for Stib to eat his daily requirement of",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,235,bn,10,252,"5
+
+To solve this problem, we need to determine how many pie order requests (orders) are needed for each of the 20 friends to receive",5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,236,bn,31,255,"10
+
+To solve this problem, we need to determine how many more kalam Ram needs to buy in order to have enough kalam to make a",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,237,bn,90,170,"600
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total amount of money Jani had initially.
+2.",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,238,bn,68,154,"45
+
+To solve this problem, we need to determine the ages of all three girls based on the given information and then find their combined age.
+
+1",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,239,bn,280,457,"240
+
+To solve this problem, we need to calculate how many students would use each door based on the given percentages and fractions:
+
+1. First",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,240,bn,21,206,"18
+
+To solve this problem, let's break it down step by step:
+
+1) Let J be the number of candies James has.
+2)",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,241,bn,6,195,"2
+
+To solve this problem, we need to understand that when two people read each other's books simultaneously, they are reading their own book as well.",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,242,bn,3,312,"140
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. **Determine the number of letters written per day",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,243,bn,250,280,"2400
+
+To solve this problem, we need to calculate how many minutes of phone calls were made during the month and then subtract that from the",2400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,244,bn,20,383,"18
+
+To solve this problem, let's break it down step by step:
+
+1) First, we know that there were initially 24 French",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,245,bn,7,298,"16
+
+To solve this problem, let's denote:
+- \( A \) as the number of shrimps in the first aquarium.
+- \(",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,246,bn,27000,357,"30000
+
+To solve this problem, we need to calculate how much money Jine earned from making commercials for a movie theater and then subtract",30000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,247,bn,32,347,"60
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of all items purchased.
+2. Divide the total",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,248,bn,300,157,"300
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total weight of all the bags.
+2. Determine the",300.0,True
+Qwen/Qwen2.5-1.5B-Instruct,249,bn,"5,600",321,"600
+
+To solve this problem, we need to calculate how many calories Surya's daughter consumed on each day and then compare it with her",600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,0,de,18,97,"8
+
+To determine how much money Janet makes from selling her eggs and muffins at the market, we need to calculate the total earnings from each activity separately",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,1,de,3,54,"6 Knäuel
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. Determine how many knäuels of blue wool",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,2,de,70000,93,"240000
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total cost of buying and repairing the house",240000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,3,de,540,69,"1800
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. Determine how many times James runs in a week",1800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,4,de,20,171,"30
+
+To solve this problem, we need to calculate the total number of servings needed for all the chickens and then divide by the number of servings per",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,5,de,64,87,"84 US-Dollar
+
+Final Answer:
+84",84.0,False
+Qwen/Qwen2.5-1.5B-Instruct,6,de,260,64,"108
+
+To solve this problem, we need to determine how many sheep each city has based on the given information and then sum them up.
+
+1",108.0,False
+Qwen/Qwen2.5-1.5B-Instruct,7,de,160,109,"160 Minuten oder 2 Stunden und 40 Minuten
+
+To solve this problem, we need to break it down into steps:
+
+1. Calculate",160.0,True
+Qwen/Qwen2.5-1.5B-Instruct,8,de,45,159,"150 Meilen
+
+Final Answer:
+150",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,9,de,460,95,"630
+
+To solve this problem, we need to calculate Eliza's total earnings for a week where she works 45 hours. We know",630.0,False
+Qwen/Qwen2.5-1.5B-Instruct,10,de,366,96,"180
+
+To solve this problem, we need to calculate the total number of downloads for each month and then sum them up.
+
+First, let's",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,11,de,694,118,"1470 US-Dollar
+
+Final Answer:
+1470",1470.0,False
+Qwen/Qwen2.5-1.5B-Instruct,12,de,13,118,"24
+
+To determine how many years it will take for Carlos to earn money from his citrus tree, we need to calculate both the revenue and expenses over",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,13,de,18,94,"10
+
+To solve this problem, we need to determine how many stoves Melanie started with based on the information given about her sales and remaining stoves",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,14,de,60,83,35%,35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,15,de,125,156,"3400
+
+To solve this problem, we need to calculate the potential profit for each option and then compare them to determine which one would yield a",3400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,16,de,230,91,"230 Meilen
+
+Final Answer:
+230",230.0,True
+Qwen/Qwen2.5-1.5B-Instruct,17,de,57500,90,"48000
+
+To solve this problem, we need to calculate Jill's total earnings from both her teaching and coaching positions over a year.
+
+First",48000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,18,de,7,57,"120 Dutzend Eier
+
+To solve this, we first calculate how many eggs she uses per day:
+
+3 Eiern / Tag *",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,19,de,6,110,"5
+
+To solve this problem, we need to calculate how far Marissa has already walked and then determine her remaining distance to cover. 
+
+Firstly,",5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,20,de,15,95,"16 L
+
+To solve this problem, let's break it down step by step:
+
+1) Initially, you have 10 liters of orage",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,21,de,14,66,"8
+
+To solve this problem, we need to determine how many years ago Raymond's son was born based on the information given:
+
+1. Raymond and Samantha",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,22,de,7,81,"14
+
+To solve this, we need to calculate the total number of DVDs sold by adding up the number of DVDs each group of customers bought:
+
+-",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,23,de,8,69,"40
+
+To solve this problem, we need to calculate how much shorter a candle will be after burning for a specific period of time. Here's the",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,24,de,26,75,"30
+
+To solve this problem, we need to work backwards from the discounted price to find the original price before the discount was applied. Here's how",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,25,de,2,119,"6
+
+To solve this problem, we need to break down the total cost of each item and then subtract that from the total amount spent by Marie to find",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,26,de,243,100,"127,50 US-Dollar
+
+Final Answer:
+127,50 US-Dollar",12750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,27,de,16,80,"360 USD
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many times Cynthia needs to buy a carton of",360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,28,de,25,89,"45
+
+The distance between the first and second stop is calculated by subtracting the distance of the first stop from the distance of the second stop, which",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,29,de,104,105,"26
+
+To solve this problem, let's break it down step by step:
+
+1. We know that a pair of high heels costs $33",26.0,False
+Qwen/Qwen2.5-1.5B-Instruct,30,de,109,66,"58 Jahre
+
+To solve this problem, we need to determine the current ages of Darrell and Allen based on their age ratio and total combined age.",58.0,False
+Qwen/Qwen2.5-1.5B-Instruct,31,de,80,110,"46
+
+To solve this problem, we need to calculate the average of three different estimates given by Gunter's friends about the number of gummy bears",46.0,False
+Qwen/Qwen2.5-1.5B-Instruct,32,de,35,74,"20
+
+To solve this problem, we need to calculate how many hours per week John spends on his dogs. 
+
+First, let's find out how",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,33,de,70,53,"75
+
+The number of gold coins that Gretchen has is 75.",75.0,False
+Qwen/Qwen2.5-1.5B-Instruct,34,de,23,85,"18
+
+Final Answer: 18",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,35,de,9,73,"160
+
+To solve this problem, we need to calculate the total number of points Mike scored in both halves of his game and then sum them up",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,36,de,75,70,"12,50 US-Dollar
+
+To solve this problem, we need to determine how much Terry would pay for a single Joghurt and then",1250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,37,de,2,106,"4
+
+The number of Lego sets that remain is 4. 
+
+To arrive at this solution:
+- John initially had 13 Lego sets.
+-",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,38,de,10,68,"5 mph
+To solve this, we first calculate how many hours he runs in a week:
+
+- On the first day, he runs for 3 hours",5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,39,de,18,99,"12
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. **Determine the speed of running and hopping:**",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,40,de,8,62,4,4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,41,de,200,201,"2000 Fuß
+
+To solve this problem, we need to understand how far Polly can throw her spear with and without the sapphire stone.",2000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,42,de,26,118,"26
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of cake pieces before any were eaten.
+2.",26.0,True
+Qwen/Qwen2.5-1.5B-Instruct,43,de,48,103,70,70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,44,de,20,121,"80
+
+To solve this problem, we need to calculate the net profit from selling 20 kerzen. Here's how:
+
+1. **Cost",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,45,de,104,152,"36 Stunden
+
+To solve this problem:
+
+1. Calculate the number of articles written each day:
+   - Monday: 5
+   - Tuesday:",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,46,de,163,153,"14
+
+The number of post-it notizzettel that were in the pack she bought is 14. 
+
+To arrive at this solution:
+1",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,47,de,800,94,"180 US-Dollar
+To solve this problem, let's break it down step by step:
+
+1. First, we need to find out how",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,48,de,8,73,"24
+
+To solve this problem, we need to convert the length of each piece of wire from inches to feet and then multiply by the number of pieces",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,49,de,30,73,"20
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of floors in the building.
+   - There are",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,50,de,294,69,"1056 US-Dollar
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many eggs are laid in a week",1056.0,False
+Qwen/Qwen2.5-1.5B-Instruct,51,de,5,75,"2 Stunden und 48 Minuten
+To solve this problem, we need to calculate the time it takes for Tom to travel back home after his fishing trip",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,52,de,15,96,"60
+
+To solve this problem, we need to determine how many comic books and toy cars Uriah needs to remove from his suitcase in order to reduce",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,53,de,40,150,"380
+
+To solve this problem, we need to calculate the total earnings for both days and then determine which day had a higher earning.
+
+For Thursday",380.0,False
+Qwen/Qwen2.5-1.5B-Instruct,54,de,40,131,"30
+
+Die Schwestern Doubtfire fahren nach Hause mit 7 Kätzchen, die sie im örtlichen Tierheim adoptiert",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,55,de,14,74,"15
+
+The number of remaining lutschers that Jean can put into a bag with two lutschers each is calculated by subtracting the number of",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,56,de,3,81,"6
+
+To determine how many times Peter can go to the movies in a week with $42, we need to calculate his total expenditure on movie tickets",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,57,de,83,136,"249
+
+To solve this problem, we need to determine how many identical kites can be loaded onto a bridge that has a maximum weight capacity of",249.0,False
+Qwen/Qwen2.5-1.5B-Instruct,58,de,57,146,"49.00 US-Dollar
+
+Final Answer: 49.00 US-Dollar",49.0,False
+Qwen/Qwen2.5-1.5B-Instruct,59,de,187,64,"1584
+
+To solve this problem, we need to calculate the total number of Himbeeren on the tree. 
+
+First, let's find",1584.0,False
+Qwen/Qwen2.5-1.5B-Instruct,60,de,17,61,"35
+
+Final Answer:
+35",35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,61,de,1430,105,"2340 US-Dollar
+
+Final Answer:
+2340",2340.0,False
+Qwen/Qwen2.5-1.5B-Instruct,62,de,25000,102,"61.875
+
+To solve this problem, we need to calculate the increase in her annual pension over time due to the additional percentage awarded after",61.875,False
+Qwen/Qwen2.5-1.5B-Instruct,63,de,1596,120,"280
+
+To solve this problem, we need to calculate the total cost of the streaming service for a year based on the given conditions:
+
+1.",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,64,de,300,136,"960
+
+To determine how many miles Sophia can drive with a full tank of gas, we need to follow these steps:
+
+1. **Determine",960.0,False
+Qwen/Qwen2.5-1.5B-Instruct,65,de,36,74,"168
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. Calculate the total time spent watching TV per week:",168.0,False
+Qwen/Qwen2.5-1.5B-Instruct,66,de,48,90,"100
+
+To solve this, we need to calculate the total number of players and trainers sent by all four schools:
+
+- Each school sends a team",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,67,de,595,85,"175
+
+To solve this problem, we need to determine the number of each type of gemstone in the treasure chest and then sum them up.",175.0,False
+Qwen/Qwen2.5-1.5B-Instruct,68,de,36,60,"12
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of boys in the school.
+2. Calculate the total",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,69,de,60,87,"20
+
+Bailey hatte am Anfang 20 US-Dollar.",20.0,False
+Qwen/Qwen2.5-1.5B-Instruct,70,de,7425,83,"2400
+
+To solve this problem, we need to calculate the total number of students Judy teaches in a week and then multiply that by the amount",2400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,71,de,60,77,"80
+
+To solve this problem, we need to break it down step by step:
+
+1. The first recipe has 20 instructions.
+2.",80.0,False
+Qwen/Qwen2.5-1.5B-Instruct,72,de,221,92,"195 US-Dollar
+
+Final Answer:
+195",195.0,False
+Qwen/Qwen2.5-1.5B-Instruct,73,de,255,79,"47,69 USD
+
+To solve this problem, we need to calculate the total cost of the handys including the interest and then divide it by",4769.0,False
+Qwen/Qwen2.5-1.5B-Instruct,74,de,88,192,"65,03
+
+To solve this problem, we need to calculate the total revenue from selling each type of flower and then sum them up.
+
+For",6503.0,False
+Qwen/Qwen2.5-1.5B-Instruct,75,de,60,107,"8
+
+To solve this problem, we need to understand that each level of the sandcastle has half the area of the one below it. If the top",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,76,de,5,128,"36
+
+To solve this problem, we need to calculate how many days are in a year and then determine how much Hundefutter is needed for each",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,77,de,100,84,"160 Pfund
+
+To solve this problem, we need to determine how much laundry each person washes and then find the difference between their totals.",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,78,de,6,76,"4 US-Dollar
+
+To determine how much money Vincent saves by buying flowers at a better price, we need to calculate the cost of purchasing 18",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,79,de,70,83,"70
+
+To solve this problem, we need to calculate the cost of the dog grooming session after applying the discount. Here's how you can do it",70.0,True
+Qwen/Qwen2.5-1.5B-Instruct,80,de,10,57,8 Liter Wasser blieb übrig.,8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,81,de,17,95,"17
+
+To solve this, we start with the initial number of stickers Charlie had, which is 10. Then we add the stickers he bought",17.0,True
+Qwen/Qwen2.5-1.5B-Instruct,82,de,623,57,"309
+To solve this problem, we need to follow these steps:
+
+1. Calculate the weight of Alex based on the given information.
+2.",309.0,False
+Qwen/Qwen2.5-1.5B-Instruct,83,de,600,62,"400
+
+To solve this problem, we need to break it down step by step:
+
+1. First, calculate the total number of roses in all",400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,84,de,15,46,"18
+
+The team has won 18 games.",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,85,de,44,123,"160
+
+To solve this problem, we need to break it down step by step:
+
+1. First, determine how many different types of shirts he",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,86,de,22,135,"12
+
+To solve this problem, we need to calculate the total number of times the Wecker has been activated over three days:
+
+1. On the",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,87,de,9360,112,"720
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the initial monthly salary for Sylvie.
+2. Determine the",720.0,False
+Qwen/Qwen2.5-1.5B-Instruct,88,de,8000,69,"22.000
+
+Final Answer:
+22.000",22.0,False
+Qwen/Qwen2.5-1.5B-Instruct,89,de,24,90,"38 US-Dollar
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of guests who will actually attend the party",38.0,False
+Qwen/Qwen2.5-1.5B-Instruct,90,de,225,129,"375 Pfund
+
+Ted needs to bring 375 pounds of potato salad for the picnic.",375.0,False
+Qwen/Qwen2.5-1.5B-Instruct,91,de,28,60,"18
+
+To solve this problem step by step:
+
+1. First, we know that Cindy has four (4) dogs.
+2. Since Marcia",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,92,de,4,77,"8 years old
+
+Final Answer:
+8",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,93,de,36,131,"39 Sekunden
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how long it takes for Lee to run the 4",39.0,False
+Qwen/Qwen2.5-1.5B-Instruct,94,de,348,92,"128
+
+Final Answer:
+128",128.0,False
+Qwen/Qwen2.5-1.5B-Instruct,95,de,40,65,"160
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of boys in the class.
+2. Determine the",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,96,de,3,62,"6 Stunden
+
+Harry hat 9 Stunden geschlafen und James hat 2/3 * 9 = 6 Stunden geschlafen. Also hat",6.0,False
+Qwen/Qwen2.5-1.5B-Instruct,97,de,12,95,"480 Tomaten
+
+Final Answer:
+480",480.0,False
+Qwen/Qwen2.5-1.5B-Instruct,98,de,5,133,"40
+
+Final Answer:
+40",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,99,de,58,135,"36
+
+Final Answer:
+36",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,100,de,175,141,"150-mal
+
+To solve this problem, we need to calculate how many times each friend's doorbell was rung and then sum those numbers",150.0,False
+Qwen/Qwen2.5-1.5B-Instruct,101,de,6,103,"13
+
+To solve this problem, we first need to calculate the total number of pages Solo needs to read:
+
+- Natural Science textbook: 4",13.0,False
+Qwen/Qwen2.5-1.5B-Instruct,102,de,26,108,"14
+
+To determine how many glasses of water John drinks in a week, we need to break down his drinking habits:
+
+1. **Daily Drinking Hab",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,103,de,140,110,"140 Minuten
+
+Final Answer:
+140",140.0,True
+Qwen/Qwen2.5-1.5B-Instruct,104,de,500,76,"250
+
+To solve this problem, we start by understanding that Poppy initially places a quarter of the puzzle pieces on the board. Since there are",250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,105,de,20,49,"16
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many cookies Cody eats.
+2. Add the number of cookies",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,106,de,72,66,"280 Inchi^3
+
+To solve this, we first calculate the volume of one kistchen:
+
+Volume = length x width x height",280.0,False
+Qwen/Qwen2.5-1.5B-Instruct,107,de,3,185,"2
+
+To solve this problem, we need to break down the time spent on each activity and then subtract it from the total hours of 7 hours to",2.0,False
+Qwen/Qwen2.5-1.5B-Instruct,108,de,50,128,"60
+
+Final Answer: 60",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,109,de,28,102,"24.00
+
+To solve this problem, we need to calculate the total cost of buying 10 gallons of gasoline at $3 per gallon",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,110,de,45,123,"50
+
+To solve this problem, we need to calculate the total number of rolls each person ate and then find their average.
+
+For Beatrice:
+-",50.0,False
+Qwen/Qwen2.5-1.5B-Instruct,111,de,16,111,"128 Liter
+
+To solve this problem, we need to calculate how much water the boat consumed based on its speed and distance traveled. Here's a",128.0,False
+Qwen/Qwen2.5-1.5B-Instruct,112,de,24,112,"12
+
+To solve this problem, we need to break it down step by step:
+
+1. **Determine the number of times the Tafel",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,113,de,25,54,"30
+
+Ryan plants 2 flowers per day for 15 days, so he has planted a total of 2 * 15 =",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,114,de,6,111,"30
+
+Final Answer: 30",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,115,de,90,155,"300
+
+To solve this problem, we need to calculate the total cost of the wood that Sasha has and then subtract it from the total revenue she",300.0,False
+Qwen/Qwen2.5-1.5B-Instruct,116,de,42,89,"60
+
+To solve this problem, we need to set up a proportion based on the given ratio of teelöffel with sugar to cups of water",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,117,de,360,55,"360 US-Dollar
+
+Final Answer:
+360",360.0,True
+Qwen/Qwen2.5-1.5B-Instruct,118,de,4,118,"4
+
+The number of containers imported on the second day is 4. 
+
+To arrive at this solution:
+1. We know that each container contains",4.0,True
+Qwen/Qwen2.5-1.5B-Instruct,119,de,95200,119,"152.000 US-Dollar
+
+To solve this problem, we need to follow these steps:
+
+1. Determine Adriens's initial salary",152.0,False
+Qwen/Qwen2.5-1.5B-Instruct,120,de,240,66,"160
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate how many weeks are in a month.
+2. Determine how",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,121,de,27,90,"31
+
+Final Answer:
+31",31.0,False
+Qwen/Qwen2.5-1.5B-Instruct,122,de,48,95,"36 Stunden
+
+To solve this problem, we need to break it down step by step:
+
+1. Sadie slept for 8 hours on Monday.",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,123,de,50,61,"45 Meilen
+
+Final Answer:
+45 Meilen",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,124,de,10,114,"90
+
+To solve this problem, we need to determine how many briefs were initially in the pile before Jennie started working on it. We know",90.0,False
+Qwen/Qwen2.5-1.5B-Instruct,125,de,10,164,"8
+
+Final Answer:
+8",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,126,de,82,100,"52
+
+Final Answer:
+52",52.0,False
+Qwen/Qwen2.5-1.5B-Instruct,127,de,120,59,70,70.0,False
+Qwen/Qwen2.5-1.5B-Instruct,128,de,880,129,"360$ To solve this problem, let's break it down step by step:
+
+1. **Cost of a single Paprika**: Given as $",360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,129,de,10000,106,"360000$ To solve this problem, we need to calculate the total revenue generated by the hospital from patient consultations and compare it with its",360000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,130,de,30,102,"24
+
+Final Answer:
+24",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,131,de,940,61,1100$,1100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,132,de,60,92,"30
+
+To solve this problem, we need to calculate the total number of tickets bought by both Pam and Fred for their day at the fair.
+
+1",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,133,de,13,86,"25
+
+The total distance Walt walked from Monday to Wednesday is 41 miles. On Tuesday, he walked 6 times as many miles as on",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,134,de,720,56,2880$,2880.0,False
+Qwen/Qwen2.5-1.5B-Instruct,135,de,40,70,"10
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many games Brian has left after losing some.
+2. Use",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,136,de,6,76,"18
+To solve this problem, we need to follow these steps:
+
+1. Determine how many of the 27 Einhörners are in Scotland",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,137,de,29,114,"18,40$ To solve this problem, we need to calculate the total cost of the items ordered and then apply the delivery fee and tip.",1840.0,False
+Qwen/Qwen2.5-1.5B-Instruct,138,de,105,117,"25
+
+To solve this problem, we need to calculate how many questions Mark could complete with the given time and then subtract that from the total number of",25.0,False
+Qwen/Qwen2.5-1.5B-Instruct,139,de,70,81,"70
+
+To solve this problem, we start by defining variables for the number of each type of Kaugummikugel:
+
+- Let \( B",70.0,True
+Qwen/Qwen2.5-1.5B-Instruct,140,de,20,67,35%,35.0,False
+Qwen/Qwen2.5-1.5B-Instruct,141,de,400,68,"2800
+
+To solve this problem, let's break it down step by step:
+
+1. We know there are 700 baby bees",2800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,142,de,140,73,360$,360.0,False
+Qwen/Qwen2.5-1.5B-Instruct,143,de,16,86,"15.75 Dollar
+
+Final Answer:
+15.75 Dollar",15.75,False
+Qwen/Qwen2.5-1.5B-Instruct,144,de,20,213,"18
+
+To solve this problem, we need to calculate both the total income and the total expenses for a week, then find the difference between them to",18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,145,de,4000,69,"40000
+
+To solve this, we first calculate how many ananas John can harvest in a month by multiplying his hectare size (1",40000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,146,de,"2,125",116,"2750
+
+Johnny hebt zusammen 500 + (500 * 3) + (500 / 4) =",2750.0,False
+Qwen/Qwen2.5-1.5B-Instruct,147,de,75,183,"45
+
+To solve this problem, we need to break it down step by step:
+
+1. **First 6 hours**: 
+   - Debra",45.0,False
+Qwen/Qwen2.5-1.5B-Instruct,148,de,30,108,34$,34.0,False
+Qwen/Qwen2.5-1.5B-Instruct,149,de,16,64,"48
+
+To solve this problem, we need to determine how many friends each person has based on the given information and then calculate how many friends James has",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,150,de,4,149,"15 Minuten
+
+To solve this problem, we need to calculate how long it takes for each person to reach home and then determine who finishes first based on",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,151,de,5,161,"10.00
+
+Final Answer: 10.00",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,152,de,4,80,"9.4
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of Kekses:
+   - Carl buys",9.4,False
+Qwen/Qwen2.5-1.5B-Instruct,153,de,48,165,"24
+
+To solve this problem, we need to work backwards from the information given:
+
+1. After the waschbär took two-thirds of the",24.0,False
+Qwen/Qwen2.5-1.5B-Instruct,154,de,272,92,384,384.0,False
+Qwen/Qwen2.5-1.5B-Instruct,155,de,280,103,"588
+
+To solve this problem, we need to calculate the total length of each type of bread and then sum them up.
+
+First, let's",588.0,False
+Qwen/Qwen2.5-1.5B-Instruct,156,de,1400,110,"3600
+
+To solve this problem, we need to calculate the total number of bananas needed for all animals over a period of two months. Here",3600.0,False
+Qwen/Qwen2.5-1.5B-Instruct,157,de,80,142,"200 Yards
+
+To solve this problem, we need to calculate the total distance each person runs and then find the difference between these distances.
+
+First",200.0,False
+Qwen/Qwen2.5-1.5B-Instruct,158,de,34,86,"39$ To solve this problem, we need to calculate the total cost of all the items Raphael bought:
+
+1. The cost of the sticke",39.0,False
+Qwen/Qwen2.5-1.5B-Instruct,159,de,15,89,"7
+
+Final Answer:
+7",7.0,False
+Qwen/Qwen2.5-1.5B-Instruct,160,de,16,89,"14
+
+To determine the water depth of the tank on Wednesday, we need to follow these steps:
+
+1. **Initial Depth**: The initial depth of",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,161,de,32,94,"47
+
+To solve this problem, we need to calculate how many fish each person caught and then add those numbers together.
+
+First, let's find out",47.0,False
+Qwen/Qwen2.5-1.5B-Instruct,162,de,92,74,144$,144.0,False
+Qwen/Qwen2.5-1.5B-Instruct,163,de,50,88,"109$ To solve this problem, we need to calculate the total value of all the items in the room based on their prices and quantities. Here",109.0,False
+Qwen/Qwen2.5-1.5B-Instruct,164,de,15,120,"140$ To solve this problem, we need to calculate the difference between the money Jackie would lose by not hiring a bookkeeper and the amount she",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,165,de,77,174,68,68.0,False
+Qwen/Qwen2.5-1.5B-Instruct,166,de,5,104,"5
+
+To solve this problem, we need to determine how many times Sandra needs to babysit her daughter in order to gather enough eggs for making 1",5.0,True
+Qwen/Qwen2.5-1.5B-Instruct,167,de,16,50,14,14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,168,de,18,51,36$,36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,169,de,120,60,"140 Meilen
+
+Final Answer:
+140",140.0,False
+Qwen/Qwen2.5-1.5B-Instruct,170,de,150,91,103$,103.0,False
+Qwen/Qwen2.5-1.5B-Instruct,171,de,1210,90,250 Bein,250.0,False
+Qwen/Qwen2.5-1.5B-Instruct,172,de,51,86,"120
+
+To solve this problem step by step:
+
+1. We know that Sally Forty-two is as old as Sally Thirty-two.
+   - This",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,173,de,18000,125,18000 $,18000.0,True
+Qwen/Qwen2.5-1.5B-Instruct,174,de,95,178,"123 Sekunden
+
+Final Answer:
+123",123.0,False
+Qwen/Qwen2.5-1.5B-Instruct,175,de,15,108,180$,180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,176,de,100,71,"180
+
+To solve this problem, we need to follow these steps:
+
+1. Determine the total number of Japanese participants.
+2. Calculate the number",180.0,False
+Qwen/Qwen2.5-1.5B-Instruct,177,de,350,151,1850 $,1850.0,False
+Qwen/Qwen2.5-1.5B-Instruct,178,de,122,73,"120
+
+To solve this problem, we need to determine the number of fish each person has and then sum them up.
+
+First, let's find",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,179,de,130,69,130 $,130.0,True
+Qwen/Qwen2.5-1.5B-Instruct,180,de,20,93,"15
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many votes the winner received.
+2. Subtract that number from",15.0,False
+Qwen/Qwen2.5-1.5B-Instruct,181,de,160,154,"800
+
+To solve this problem, let's break it down step by step:
+
+1) Let R be the number of red roses and W be",800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,182,de,23,60,"42
+
+Jean is two years older than Mark. Two years ago, Mark was 5 years older than half of Jean's age at that time.",42.0,False
+Qwen/Qwen2.5-1.5B-Instruct,183,de,2,196,"120 sekunden
+
+Final Answer:
+120",120.0,False
+Qwen/Qwen2.5-1.5B-Instruct,184,de,25,65,10%,10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,185,de,30,79,"30
+
+To solve this problem, we start by understanding that Jenna picked half as many apples as her mother did. If her mother picked 20",30.0,True
+Qwen/Qwen2.5-1.5B-Instruct,186,de,5,180,"8
+
+To solve this problem, we need to break it down into smaller parts and use the given information step by step:
+
+1. **Hamsters (",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,187,de,106,71,106 $,106.0,True
+Qwen/Qwen2.5-1.5B-Instruct,188,de,50,128,"160
+
+To solve this problem, we need to break it down into steps:
+
+1. **Calculate the total revenue from selling the sacks of wheat",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,189,de,34,115,18$,18.0,False
+Qwen/Qwen2.5-1.5B-Instruct,190,de,360,54,"60
+
+To solve this, we first calculate how many minutes it takes for John to collect his 3 hours of fruit. Since there are 6",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,191,de,5,68,"0.175
+
+To determine how much food a group of ten ants needs per day:
+
+1. First, calculate the total amount of food needed",0.175,False
+Qwen/Qwen2.5-1.5B-Instruct,192,de,91,84,"48
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the net growth of trees per year.
+   - Net growth =",48.0,False
+Qwen/Qwen2.5-1.5B-Instruct,193,de,24,189,"24
+
+To solve this problem, we need to follow these steps:
+
+1. **Initial Count**: On Friday morning, there are 18 roses",24.0,True
+Qwen/Qwen2.5-1.5B-Instruct,194,de,10,70,14 $,14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,195,de,12,69,"4,80$",480.0,False
+Qwen/Qwen2.5-1.5B-Instruct,196,de,120,64,"160 Pfund
+
+To solve this, we first calculate how many pounds of carrots are needed for all restaurants combined:
+
+\[ \text{Total pounds",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,197,de,6277,73,"6297
+
+Final Answer:
+6297",6297.0,False
+Qwen/Qwen2.5-1.5B-Instruct,198,de,320,122,"130
+
+Final Answer:
+130",130.0,False
+Qwen/Qwen2.5-1.5B-Instruct,199,de,7500,128,"2500
+
+Final Answer:
+2500",2500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,200,de,55,71,"105 L
+
+To solve this problem, we need to calculate the total amount of water Baldur hols in a day by adding the amount he",105.0,False
+Qwen/Qwen2.5-1.5B-Instruct,201,de,"114,200",103,63000$,63000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,202,de,100,91,"1000
+
+To solve this, we multiply the number of tons produced per day by the number of barrels made from each ton:
+
+5 tons/day",1000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,203,de,31,155,"14
+
+To solve this problem, we need to break it down into parts and calculate step by step:
+
+1. **Sandwiches**:",14.0,False
+Qwen/Qwen2.5-1.5B-Instruct,204,de,98,104,"74
+
+To solve this problem, we need to calculate the total number of green, blue, and red pens Janet has after purchasing additional sets. Here",74.0,False
+Qwen/Qwen2.5-1.5B-Instruct,205,de,98,131,"95
+
+To solve this problem, we need to calculate the required score for the sixth test so that Brinley's average is exactly 93",95.0,False
+Qwen/Qwen2.5-1.5B-Instruct,206,de,860,111,"1800
+
+To solve this problem, we need to calculate the total distance Michael covered in both periods of his cycling routine and then sum them up",1800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,207,de,2600,104,"16000
+To solve this problem, we need to calculate the total weight of the sweets in Joe's Halloween treat box. Here are the",16000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,208,de,76,102,"36
+
+To solve this problem, we need to calculate the total number of cakes Rose bought over three days:
+
+1. On Monday, she bought",36.0,False
+Qwen/Qwen2.5-1.5B-Instruct,209,de,145,81,"8400$ To solve this problem, let's denote the cost of a dozen plates as \( P \) and the cost of a single plate",8400.0,False
+Qwen/Qwen2.5-1.5B-Instruct,210,de,10,158,"8
+
+To solve this problem, we need to calculate how much money Sara will earn from mowing lawns and then determine how many times she needs to",8.0,False
+Qwen/Qwen2.5-1.5B-Instruct,211,de,4,92,"10
+
+Final Answer:
+10",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,212,de,5,75,"0.75
+To determine how many hours Gary spends walking around the park, we need to follow these steps:
+
+1. **Calculate the perimeter of",0.75,False
+Qwen/Qwen2.5-1.5B-Instruct,213,de,250,91,"500 - (100 + 50) = 350 Kunden
+
+Final Answer: 350 Kunden",500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,214,de,8,89,"160
+
+To solve this problem, let's denote the initial amount of water in the small swimming pool as \( x \) gallons and in the",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,215,de,44,93,40,40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,216,de,220,84,3840 $,3840.0,False
+Qwen/Qwen2.5-1.5B-Instruct,217,de,15,55,"15 Blumen
+
+Final Answer:
+15",15.0,True
+Qwen/Qwen2.5-1.5B-Instruct,218,de,45,70,"30
+
+To solve this problem, we need to determine the current ages of Adrian's alter ego (Adrian), Harriet, and Zack based on",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,219,de,54,92,38,38.0,False
+Qwen/Qwen2.5-1.5B-Instruct,220,de,70,89,"75 Minuten
+
+Final Answer:
+75",75.0,False
+Qwen/Qwen2.5-1.5B-Instruct,221,de,90,89,"30 Liter
+
+Final Answer:
+30",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,222,de,140,54,"160 Blumen
+
+Final Answer:
+160",160.0,False
+Qwen/Qwen2.5-1.5B-Instruct,223,de,20000,76,"24000$ To solve this, we first calculate the amount spent on advertising for each year and then sum them up:
+
+For the first year",24000.0,False
+Qwen/Qwen2.5-1.5B-Instruct,224,de,180,102,"246$ To solve this problem, we need to calculate the cost for each person's rental and then sum them up.
+
+For Carlos:
+- The",246.0,False
+Qwen/Qwen2.5-1.5B-Instruct,225,de,9,93,"12 Tage
+
+Final Answer:
+12",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,226,de,33,114,57%,57.0,False
+Qwen/Qwen2.5-1.5B-Instruct,227,de,9,169,"8,75$ To solve this problem, we need to calculate the total cost of the burrito and then subtract the amount he has already paid for",875.0,False
+Qwen/Qwen2.5-1.5B-Instruct,228,de,1,94,"12
+
+To solve this problem, we need to calculate how long it takes for both Kalinda and her mother to complete the puzzle together.
+
+First,",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,229,de,21,133,"60
+
+To solve this problem, we need to follow these steps:
+
+1. Calculate the number of ripe melons after two months.
+2. Determine",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,230,de,"276,000",91,"34800$ To solve this, first calculate the total cost of the cars without considering the additional costs:
+
+Total cost of cars = Number of",34800.0,False
+Qwen/Qwen2.5-1.5B-Instruct,231,de,50,100,"40
+
+Final Answer:
+40",40.0,False
+Qwen/Qwen2.5-1.5B-Instruct,232,de,75,80,"100
+
+To solve this problem, we need to determine the total number of insects in the garden based on the given information:
+
+1. We know",100.0,False
+Qwen/Qwen2.5-1.5B-Instruct,233,de,12,88,"12
+
+Final Answer: 12",12.0,True
+Qwen/Qwen2.5-1.5B-Instruct,234,de,21,90,"12
+
+To solve this problem, we need to follow these steps:
+
+1. Determine how many tomatoes Steve eats per day.
+2. Calculate how many",12.0,False
+Qwen/Qwen2.5-1.5B-Instruct,235,de,10,85,"5
+
+To solve this problem, we need to determine how many pizzas are required for each person and then calculate the total number of pizzas needed based on that",5.0,False
+Qwen/Qwen2.5-1.5B-Instruct,236,de,31,107,"30
+
+Ram kann mit den 25 Stiften 125 Stifte machen, da jede Stiftstaste eine neue St",30.0,False
+Qwen/Qwen2.5-1.5B-Instruct,237,de,90,68,"60$ To solve this problem, we start by calculating the initial amount of money Johnny had after adding his additional money:
+
+\[ \text{Initial Amount",60.0,False
+Qwen/Qwen2.5-1.5B-Instruct,238,de,68,61,"57
+
+To solve this problem step by step:
+
+1. We know that Jessa is 20 years old.
+2. Jessa is five",57.0,False
+Qwen/Qwen2.5-1.5B-Instruct,239,de,280,129,"240
+
+To solve this problem, we need to break it down step by step:
+
+1. **Total number of students**: The total number of",240.0,False
+Qwen/Qwen2.5-1.5B-Instruct,240,de,21,59,"27
+
+To solve this problem, let's break it down step by step:
+
+1. **Determine how many Bonbons Robert has:**",27.0,False
+Qwen/Qwen2.5-1.5B-Instruct,241,de,6,55,"4
+
+To solve this problem, we need to consider the number of books each person has and how they interact with them:
+
+1. Dolly has two",4.0,False
+Qwen/Qwen2.5-1.5B-Instruct,242,de,3,102,"104
+
+To solve this problem, we need to break it down into smaller steps:
+
+1. **Determine how many people Mike is still friends",104.0,False
+Qwen/Qwen2.5-1.5B-Instruct,243,de,250,90,"670
+
+To solve this problem, we need to calculate how many minutes Jason has left after making his phone calls for the month. Here's a",670.0,False
+Qwen/Qwen2.5-1.5B-Instruct,244,de,20,109,"10
+
+To solve this problem step by step:
+
+1. Griffin starts with 24 Pommes frites.
+2. Kyle takes 5 Pom",10.0,False
+Qwen/Qwen2.5-1.5B-Instruct,245,de,7,99,"16
+
+To solve this problem, let's denote:
+- \( S_1 \) as the number of snails in the first aquarium,
+-",16.0,False
+Qwen/Qwen2.5-1.5B-Instruct,246,de,27000,133,37500$,37500.0,False
+Qwen/Qwen2.5-1.5B-Instruct,247,de,32,129,"37$ To solve this problem, we first need to calculate the total amount spent on party supplies and decorations by Isabelle:
+
+- Kuchenzut",37.0,False
+Qwen/Qwen2.5-1.5B-Instruct,248,de,300,66,"300$ To solve this problem, we need to follow these steps:
+
+1. Calculate the total weight of the zucchini in pounds.
+2.",300.0,True
+Qwen/Qwen2.5-1.5B-Instruct,249,de,"5,600",106,"600
+
+To solve this problem, we need to determine how many cookies Sue ate on each day and then compare it with her sister's consumption.",600.0,False

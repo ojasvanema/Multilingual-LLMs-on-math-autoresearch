@@ -1,0 +1,5 @@
+language,rows,accuracy
+bn,250,0.028
+de,250,0.04
+en,250,0.06
+sw,250,0.004

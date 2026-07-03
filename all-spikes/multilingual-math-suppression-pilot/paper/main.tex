@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-Multilingual mathematical reasoning failures are often treated as language-understanding failures, but that behavioral label does not distinguish total absence of task-relevant information from a recoverable internal state. We present a scoped pilot for testing this distinction on parallel MGSM problems. The contribution is deliberately narrow: a reproducible dataset audit, a layerwise hidden-state and answer-prefix patching protocol, and first GPU runs with controls for tokenization, answer leakage, and generic middle-layer effects. Local CPU experiments confirm that the selected MGSM subset contains 250 matched problems in English, Swahili, Bengali, and German, with identical final-answer labels across languages. Kaggle T4 runs with Qwen2.5-1.5B-Instruct and Gemma-2-2B-IT on 40 problems did not find reliable same-problem patch specificity: same-problem English patches did not improve correct-answer probability more than wrong-problem English patches on average. This negative result narrows the suppression hypothesis and motivates behavioral filtering before SAE or geometry claims.
+Multilingual mathematical reasoning failures are often treated as language-understanding failures, but that behavioral label does not distinguish total absence of task-relevant information from a recoverable internal state. We present a scoped pilot for testing this distinction on parallel MGSM problems. The contribution is deliberately narrow: a reproducible dataset audit, a layerwise hidden-state and answer-prefix patching protocol, and first GPU runs with controls for tokenization, answer leakage, and generic middle-layer effects. Local CPU experiments confirm that the selected MGSM subset contains 250 matched problems in English, Swahili, Bengali, and German, with identical final-answer labels across languages. Kaggle T4 runs with Qwen2.5-1.5B-Instruct and Gemma-2-2B-IT on 40 unfiltered problems did not find reliable same-problem patch specificity. A corrected behavioral-filtered Qwen run over all 250 problems found 39 English-correct/target-wrong pairs, but patching those failures also did not produce a meaningful same-problem advantage. The same behavioral-filtered protocol on Gemma found 29 filtered pairs and positive same-problem patch advantages in all three target languages, but the behavioral baseline was very weak, with 4.8\% English accuracy and many empty generations. The current evidence is therefore suggestive for Gemma but not decisive, and it motivates stronger behavioral baselines before SAE or geometry claims.
 \end{abstract}
 
 \section{Introduction}
@@ -145,6 +145,28 @@ Gemma & Swahili & -0.03428 & -0.03210 & -0.00219 \\
 \label{fig:patch}
 \end{figure}
 
+We next ran the corrected behavioral-filtered follow-up over all 250 MGSM problems. Prediction extraction used the first generated number, because models often emit an answer followed by explanatory text containing additional numbers. For Qwen, greedy answer-only accuracy was low: 7.6\% in English, 4.8\% in Bengali, 7.2\% in German, and 2.0\% in Swahili. The filter produced 39 English-correct/target-wrong pairs: 13 Bengali, 10 German, and 16 Swahili. Patching completed with zero errors, but same-problem patches again failed to beat controls in a meaningful way.
+
+Gemma behaved differently under the same filtered protocol. Its answer-only baseline was even weaker: 4.8\% English accuracy, 1.2\% Bengali, 2.0\% German, and 2.0\% Swahili, with empty-generation rates of 75.2\% in English, 92.4\% in Bengali, 77.6\% in German, and 64.0\% in Swahili. The filter produced 29 English-correct/target-wrong pairs: 11 Bengali, 8 German, and 10 Swahili. On those filtered pairs, same-problem English patching beat wrong-problem donors in every target language. Table~\ref{tab:filtered} reports both filtered runs.
+
+\begin{table}[t]
+\caption{Behavioral-filtered results. Same-minus-wrong compares same-problem English donors against wrong-problem English donors. Same-minus-same-answer compares against same-answer different-problem donors when available.}
+\label{tab:filtered}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Language & Pairs & Same minus wrong & Same minus same-answer \\
+\midrule
+Qwen & Bengali & 13 & -0.00003 & -0.00207 \\
+Qwen & German & 10 & -0.00184 & -0.00490 \\
+Qwen & Swahili & 16 & -0.00351 & -0.00087 \\
+Gemma & Bengali & 11 & 0.01121 & 0.05452 \\
+Gemma & German & 8 & 0.00374 & 0.03749 \\
+Gemma & Swahili & 10 & 0.00668 & 0.04133 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \section{Reviewer-style risk assessment}
 
 \textbf{Tokenization and position mismatch.} The protocol patches only at the answer prefix in answer-only prompts. Bengali is heavily tokenization-confounded in both completed models, averaging 178 more Qwen tokens and 71 more Gemma tokens than English.
@@ -159,11 +181,11 @@ Gemma & Swahili & -0.03428 & -0.03210 & -0.00219 \\
 
 \section{Next experiments}
 
-The next experiment should add behavioral filtering. The current runs patch all 40 examples, not only examples where English is correct and the target language fails. A stronger test should first generate answer-only outputs for all 250 MGSM examples, keep English-correct/target-failed pairs, and rerun patching on that subset. It should also add a same-answer different-problem donor. The Llama-3.1-8B run should move to a larger GPU before being used for architecture comparison. SAE and number-geometry analyses should remain deferred until same-problem patching beats these controls.
+The next experiment should improve the behavioral baseline before more interpretability work. Qwen's answer-only English accuracy is only 7.6\%, and Gemma's is only 4.8\% with many empty generations, so both filtered sets are small and may reflect weak prompting rather than a clean multilingual reasoning gap. A stronger test should use a prompt/model setup with substantially higher English accuracy, then rerun filtering and patching. The Llama-3.1-8B run should move to a larger GPU before being used for architecture comparison. SAE and number-geometry analyses should remain deferred until a positive filtered patching result replicates under a stronger behavior baseline.
 
 \section{Conclusion}
 
-This spike converts an ambitious mechanistic hypothesis into a falsifiable pilot. The completed local work verifies dataset alignment for English, Swahili, Bengali, and German MGSM. The first two completed GPU runs are negative for the simple version of the hypothesis: answer-prefix English patching did not beat wrong-problem English patching on average in Qwen or Gemma. This does not rule out internal recoverability in filtered failure cases, but it does rule out treating unfiltered answer-prefix patch gains as evidence for syntax suppression.
+This spike converts an ambitious mechanistic hypothesis into a falsifiable pilot. The completed local work verifies dataset alignment for English, Swahili, Bengali, and German MGSM. The first two completed unfiltered GPU runs are negative for the simple version of the hypothesis: answer-prefix English patching did not beat wrong-problem English patching on average in Qwen or Gemma. The behavioral-filtered Qwen run is also negative or near-zero. The behavioral-filtered Gemma run is the first positive signal, but it is based on only 29 filtered pairs and a very weak generation baseline. This is enough to justify replication with better prompting and a stronger model setup, but not enough to claim syntax suppression.
 
 \begin{ack}
 This project was assisted by Claude and other AI coding and writing systems for experiment design, code generation, analysis scaffolding, and manuscript drafting. All claims in this draft are limited to the experiments that were actually run.
@@ -194,11 +216,16 @@ MODEL_NAME = "google/gemma-2-2b-it"
 N_PROBLEMS = 40
 PATCH_LAYERS = "all"
 DTYPE = "float16"
+
+Behavioral-filtered Qwen and Gemma:
+N_BEHAVIOR_PROBLEMS = 250
+PATCH_LAYERS = "all"
+prediction_extractor = first generated number
 \end{verbatim}
 
 \section{Session flow and human input}
 
-The human provided \texttt{RQ.md}, which proposed the central hypothesis that multilingual math failures may reflect suppressed mathematical features rather than total concept absence. The human asked the agent to follow \texttt{voila.md}, design experiments, write code, run local tasks, specify GPU requirements, gather results, and draft a paper. The agent read the project instructions, used the default two-hour time budget because no explicit budget was supplied, inspected local resources, obtained skeptical sub-agent feedback, narrowed the claim, wrote the code and draft inside \texttt{all-spikes/multilingual-math-suppression-pilot/}, downloaded MGSM locally, and generated the dataset audit figures. The human ran the Qwen GPU notebook on Kaggle and returned \texttt{mgsm\_patch\_outputs.zip}. The human then ran the gated Gemma/Llama notebook and returned \texttt{mgsm\_patch\_outputs\_multi.zip}; Gemma completed and Llama failed during loading with T4 out-of-memory. The agent parsed the runs locally and updated the draft with the negative control-adjusted patching results.
+The human provided \texttt{RQ.md}, which proposed the central hypothesis that multilingual math failures may reflect suppressed mathematical features rather than total concept absence. The human asked the agent to follow \texttt{voila.md}, design experiments, write code, run local tasks, specify GPU requirements, gather results, and draft a paper. The agent read the project instructions, used the default two-hour time budget because no explicit budget was supplied, inspected local resources, obtained skeptical sub-agent feedback, narrowed the claim, wrote the code and draft inside \texttt{all-spikes/multilingual-math-suppression-pilot/}, downloaded MGSM locally, and generated the dataset audit figures. The human ran the Qwen GPU notebook on Kaggle and returned \texttt{mgsm\_patch\_outputs.zip}. The human then ran the gated Gemma/Llama notebook and returned \texttt{mgsm\_patch\_outputs\_multi.zip}; Gemma completed and Llama failed during loading with T4 out-of-memory. The agent parsed the runs locally and updated the draft with the negative control-adjusted patching results. The human then ran the corrected behavioral-filtered Qwen notebook and returned \texttt{mgsm\_behavior\_filter\_outputs.zip}; the agent parsed it and updated the draft with the filtered negative result. The human then ran the same behavioral-filtered notebook for Gemma and returned \texttt{mgsm\_behavior\_filter\_outputs\_gemma.zip}; the agent parsed it and updated the draft with the positive but caveated filtered Gemma result.
 
 \section*{Conference For AI Scientists 2026 - AI Involvement Checklist}
 \label{checklist_ai_involvement}
@@ -254,11 +281,11 @@ Explanation: AI systems drafted this manuscript and structured the limitations a
 \begin{enumerate}
 \item {\bf Claims}
 \item[] Answer: \answerYes{}
-\item[] Justification: The abstract and introduction state the completed dataset audit and the negative Qwen/Gemma GPU patching results without claiming syntax suppression.
+\item[] Justification: The abstract and introduction state the completed dataset audit, negative unfiltered Qwen/Gemma GPU patching results, the negative corrected behavioral-filtered Qwen result, and the positive but caveated behavioral-filtered Gemma result without claiming syntax suppression.
 
 \item {\bf Limitations}
 \item[] Answer: \answerYes{}
-\item[] Justification: Limitations are discussed in the risk assessment and conclusion, including unfiltered examples, tokenization confounds, and no SAE evidence yet.
+\item[] Justification: Limitations are discussed in the risk assessment and conclusion, including low answer-only English accuracy, Gemma empty generations, tokenization confounds, and no SAE evidence yet.
 
 \item {\bf Theory assumptions and proofs}
 \item[] Answer: \answerNA{}
@@ -274,7 +301,7 @@ Explanation: AI systems drafted this manuscript and structured the limitations a
 
 \item {\bf Experimental setting/details}
 \item[] Answer: \answerYes{}
-\item[] Justification: The local hardware, dataset languages, scripts, Kaggle models, and patching configurations are specified.
+\item[] Justification: The local hardware, dataset languages, scripts, Kaggle models, filtering protocol, and patching configurations are specified.
 
 \item {\bf Experiment statistical significance}
 \item[] Answer: \answerNo{}

@@ -27,6 +27,8 @@ Local work should cover dataset download, dataset inspection, token/length audit
 - `notebooks/KAGGLE_INSTRUCTIONS.md`: exact Kaggle workflow and output-transfer instructions.
 - `notebooks/kaggle_multimodel_activation_patching_notebook.py`: Kaggle notebook for gated Gemma 2 and Llama 3.1 runs using an HF token from Kaggle secrets.
 - `notebooks/KAGGLE_MULTIMODEL_INSTRUCTIONS.md`: exact instructions for the gated multi-model run.
+- `notebooks/kaggle_behavioral_filter_patching_notebook.py`: next-step Kaggle notebook that generates all MGSM answers, filters English-correct/target-wrong pairs, then patches only those failures.
+- `notebooks/KAGGLE_BEHAVIOR_FILTER_INSTRUCTIONS.md`: instructions for the behavioral-filtered run.
 - `experiment_plan.md`: scoped experiments, controls, and success criteria.
 - `progress_log.md`: running log of assumptions, results, and surprises.
 - `paper/main.tex`: CAISc-format draft.
@@ -103,6 +105,31 @@ The Llama run uses 4-bit loading because 8B fp16 is too large for a typical Kagg
 ```
 
 SAE note: Gemma Scope is available for Gemma 2, including 2B/9B base model SAEs and selected 9B IT residual SAEs. Llama Scope is available for Llama-3.1-8B base. For exact SAE follow-up, prefer base models even if instruction-tuned models are easier for answer-only behavior.
+
+## Behavioral-Filtered Workflow
+
+Use [notebooks/kaggle_behavioral_filter_patching_notebook.py](notebooks/kaggle_behavioral_filter_patching_notebook.py). It first generates answer-only outputs for all 250 MGSM examples, identifies `English-correct / target-wrong` pairs, and then reruns patching only on those filtered failures.
+
+Default model:
+
+```python
+MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct"
+MODEL_LABEL = "qwen25_1p5b_instruct"
+MAX_FAILURES_PER_LANGUAGE = None
+PATCH_LAYERS = "all"
+```
+
+If patching is too slow, use:
+
+```python
+MAX_FAILURES_PER_LANGUAGE = 40
+```
+
+Output:
+
+```text
+/kaggle/working/mgsm_behavior_filter_outputs.zip
+```
 
 ## CLI GPU Command
 
